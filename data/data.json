@@ -1,59 +1,59 @@
 {
  "schema": 3,
- "generatedAt": "2026-11-28T11:57:29.389Z",
+ "generatedAt": "2026-11-29T12:08:41.082Z",
  "weekStarts": [
-  "2025-11-29T11:57:29.389Z",
-  "2025-12-06T11:57:29.389Z",
-  "2025-12-13T11:57:29.389Z",
-  "2025-12-20T11:57:29.389Z",
-  "2025-12-27T11:57:29.389Z",
-  "2026-01-03T11:57:29.389Z",
-  "2026-01-10T11:57:29.389Z",
-  "2026-01-17T11:57:29.389Z",
-  "2026-01-24T11:57:29.389Z",
-  "2026-01-31T11:57:29.389Z",
-  "2026-02-07T11:57:29.389Z",
-  "2026-02-14T11:57:29.389Z",
-  "2026-02-21T11:57:29.389Z",
-  "2026-02-28T11:57:29.389Z",
-  "2026-03-07T11:57:29.389Z",
-  "2026-03-14T11:57:29.389Z",
-  "2026-03-21T11:57:29.389Z",
-  "2026-03-28T11:57:29.389Z",
-  "2026-04-04T11:57:29.389Z",
-  "2026-04-11T11:57:29.389Z",
-  "2026-04-18T11:57:29.389Z",
-  "2026-04-25T11:57:29.389Z",
-  "2026-05-02T11:57:29.389Z",
-  "2026-05-09T11:57:29.389Z",
-  "2026-05-16T11:57:29.389Z",
-  "2026-05-23T11:57:29.389Z",
-  "2026-05-30T11:57:29.389Z",
-  "2026-06-06T11:57:29.389Z",
-  "2026-06-13T11:57:29.389Z",
-  "2026-06-20T11:57:29.389Z",
-  "2026-06-27T11:57:29.389Z",
-  "2026-07-04T11:57:29.389Z",
-  "2026-07-11T11:57:29.389Z",
-  "2026-07-18T11:57:29.389Z",
-  "2026-07-25T11:57:29.389Z",
-  "2026-08-01T11:57:29.389Z",
-  "2026-08-08T11:57:29.389Z",
-  "2026-08-15T11:57:29.389Z",
-  "2026-08-22T11:57:29.389Z",
-  "2026-08-29T11:57:29.389Z",
-  "2026-09-05T11:57:29.389Z",
-  "2026-09-12T11:57:29.389Z",
-  "2026-09-19T11:57:29.389Z",
-  "2026-09-26T11:57:29.389Z",
-  "2026-10-03T11:57:29.389Z",
-  "2026-10-10T11:57:29.389Z",
-  "2026-10-17T11:57:29.389Z",
-  "2026-10-24T11:57:29.389Z",
-  "2026-10-31T11:57:29.389Z",
-  "2026-11-07T11:57:29.389Z",
-  "2026-11-14T11:57:29.389Z",
-  "2026-11-21T11:57:29.389Z"
+  "2025-11-30T12:08:41.082Z",
+  "2025-12-07T12:08:41.082Z",
+  "2025-12-14T12:08:41.082Z",
+  "2025-12-21T12:08:41.082Z",
+  "2025-12-28T12:08:41.082Z",
+  "2026-01-04T12:08:41.082Z",
+  "2026-01-11T12:08:41.082Z",
+  "2026-01-18T12:08:41.082Z",
+  "2026-01-25T12:08:41.082Z",
+  "2026-02-01T12:08:41.082Z",
+  "2026-02-08T12:08:41.082Z",
+  "2026-02-15T12:08:41.082Z",
+  "2026-02-22T12:08:41.082Z",
+  "2026-03-01T12:08:41.082Z",
+  "2026-03-08T12:08:41.082Z",
+  "2026-03-15T12:08:41.082Z",
+  "2026-03-22T12:08:41.082Z",
+  "2026-03-29T12:08:41.082Z",
+  "2026-04-05T12:08:41.082Z",
+  "2026-04-12T12:08:41.082Z",
+  "2026-04-19T12:08:41.082Z",
+  "2026-04-26T12:08:41.082Z",
+  "2026-05-03T12:08:41.082Z",
+  "2026-05-10T12:08:41.082Z",
+  "2026-05-17T12:08:41.082Z",
+  "2026-05-24T12:08:41.082Z",
+  "2026-05-31T12:08:41.082Z",
+  "2026-06-07T12:08:41.082Z",
+  "2026-06-14T12:08:41.082Z",
+  "2026-06-21T12:08:41.082Z",
+  "2026-06-28T12:08:41.082Z",
+  "2026-07-05T12:08:41.082Z",
+  "2026-07-12T12:08:41.082Z",
+  "2026-07-19T12:08:41.082Z",
+  "2026-07-26T12:08:41.082Z",
+  "2026-08-02T12:08:41.082Z",
+  "2026-08-09T12:08:41.082Z",
+  "2026-08-16T12:08:41.082Z",
+  "2026-08-23T12:08:41.082Z",
+  "2026-08-30T12:08:41.082Z",
+  "2026-09-06T12:08:41.082Z",
+  "2026-09-13T12:08:41.082Z",
+  "2026-09-20T12:08:41.082Z",
+  "2026-09-27T12:08:41.082Z",
+  "2026-10-04T12:08:41.082Z",
+  "2026-10-11T12:08:41.082Z",
+  "2026-10-18T12:08:41.082Z",
+  "2026-10-25T12:08:41.082Z",
+  "2026-11-01T12:08:41.082Z",
+  "2026-11-08T12:08:41.082Z",
+  "2026-11-15T12:08:41.082Z",
+  "2026-11-22T12:08:41.082Z"
  ],
  "profile": {
   "login": "kosuke-satake",
@@ -119,10 +119,10 @@
  ],
  "projects": [
   {
-   "id": "kosuke-apps/Routeline",
-   "owner": "kosuke-apps",
+   "id": "tinylevers/Routeline",
+   "owner": "tinylevers",
    "name": "Routeline",
-   "url": "https://github.com/kosuke-apps/Routeline",
+   "url": "https://github.com/tinylevers/Routeline",
    "homepage": null,
    "summary": "Live Madison, WI bus map for iPhone: offline map with every route and stop, live buses, trip planner with transfers, and punctuality measured from its own recordings.",
    "group": "Apps/iPhone",
@@ -239,12 +239,12 @@
     0,
     0,
     0,
-    15,
-    27,
-    6,
+    30,
     14,
+    8,
+    13,
     5,
-    10,
+    7,
     1,
     4,
     0
@@ -258,25 +258,25 @@
     {
      "subject": "Point the links at the renamed repository, and send privacy questions to Discussions",
      "date": "2026-11-17T17:18:57Z",
-     "url": "https://github.com/kosuke-apps/Routeline/commit/b6016cb266554505140956a3046024d4ad6aaa41"
+     "url": "https://github.com/tinylevers/Routeline/commit/b6016cb266554505140956a3046024d4ad6aaa41"
     },
     {
      "subject": "Use the new name for every identifier, and document moving the local setup",
      "date": "2026-11-17T00:32:49Z",
-     "url": "https://github.com/kosuke-apps/Routeline/commit/5f6ec9ed2d10a53aca4cc623aa44bb11d41716c8"
+     "url": "https://github.com/tinylevers/Routeline/commit/5f6ec9ed2d10a53aca4cc623aa44bb11d41716c8"
     },
     {
      "subject": "Use the new name in the sentences about the licence",
      "date": "2026-11-16T19:22:57Z",
-     "url": "https://github.com/kosuke-apps/Routeline/commit/2517492cdc3bfd31293ce29dad05f671c112c94a"
+     "url": "https://github.com/tinylevers/Routeline/commit/2517492cdc3bfd31293ce29dad05f671c112c94a"
     }
    ]
   },
   {
-   "id": "kosuke-apps/Mantissa",
-   "owner": "kosuke-apps",
+   "id": "tinylevers/Mantissa",
+   "owner": "tinylevers",
    "name": "Mantissa",
-   "url": "https://github.com/kosuke-apps/Mantissa",
+   "url": "https://github.com/tinylevers/Mantissa",
    "homepage": null,
    "summary": "Offline scientific and graphing calculator for iPhone: exact answers, equations, calculus and graphs. No ads, no accounts, no network.",
    "group": "Apps/iPhone",
@@ -370,13 +370,13 @@
     0,
     0,
     0,
-    11,
-    20,
     17,
-    4,
-    9,
-    6,
-    19,
+    21,
+    13,
+    5,
+    5,
+    24,
+    1,
     0
    ],
    "releases": {
@@ -385,7 +385,7 @@
      "tag": "v1.1.1",
      "name": "Mantissa 1.1.1",
      "publishedAt": "2026-11-16T13:59:14Z",
-     "url": "https://github.com/kosuke-apps/Mantissa/releases/tag/v1.1.1",
+     "url": "https://github.com/tinylevers/Mantissa/releases/tag/v1.1.1",
      "prerelease": false
     },
     "history": [
@@ -435,25 +435,25 @@
     {
      "subject": "Version 1.1.1: the mode chip is always shown; long names fit their keys",
      "date": "2026-11-16T13:33:10Z",
-     "url": "https://github.com/kosuke-apps/Mantissa/commit/6c40038ba8c715b7e573b4015e2c14720b408efc"
+     "url": "https://github.com/tinylevers/Mantissa/commit/6c40038ba8c715b7e573b4015e2c14720b408efc"
     },
     {
      "subject": "Keyboard modes: Standard, Matrices, Statistics and probability",
      "date": "2026-11-15T20:53:02Z",
-     "url": "https://github.com/kosuke-apps/Mantissa/commit/d8e99f216d6f2d2dfc402210b099acde2905d7a8"
+     "url": "https://github.com/tinylevers/Mantissa/commit/d8e99f216d6f2d2dfc402210b099acde2905d7a8"
     },
     {
      "subject": "Data keys start at three rows",
      "date": "2026-11-15T20:33:42Z",
-     "url": "https://github.com/kosuke-apps/Mantissa/commit/6c308615117445b37a53b240be227f9c6ef59452"
+     "url": "https://github.com/tinylevers/Mantissa/commit/6c308615117445b37a53b240be227f9c6ef59452"
     }
    ]
   },
   {
-   "id": "kosuke-apps/Kitbag",
-   "owner": "kosuke-apps",
+   "id": "tinylevers/Kitbag",
+   "owner": "tinylevers",
    "name": "Kitbag",
-   "url": "https://github.com/kosuke-apps/Kitbag",
+   "url": "https://github.com/tinylevers/Kitbag",
    "homepage": null,
    "summary": "One iPhone app for a student's everyday tools (timetable, GPA, calendar, notes, weather) that also runs Headway and Mantissa inside itself.",
    "group": "Apps/iPhone",
@@ -559,9 +559,9 @@
     0,
     0,
     0,
+    33,
+    28,
     1,
-    54,
-    7,
     0,
     0,
     0,
@@ -576,25 +576,25 @@
     {
      "subject": "Fix the crash when editing a note: return the system's own Info dictionary",
      "date": "2026-10-26T17:52:17Z",
-     "url": "https://github.com/kosuke-apps/Kitbag/commit/395df68fd24573242eaa33702071c5841bee7f5e"
+     "url": "https://github.com/tinylevers/Kitbag/commit/395df68fd24573242eaa33702071c5841bee7f5e"
     },
     {
      "subject": "README: add the icon, four screenshots and a short overview at the top",
      "date": "2026-10-26T00:11:12Z",
-     "url": "https://github.com/kosuke-apps/Kitbag/commit/32d95b8430efd50fa581c1ca3753bcc62f534f99"
+     "url": "https://github.com/tinylevers/Kitbag/commit/32d95b8430efd50fa581c1ca3753bcc62f534f99"
     },
     {
      "subject": "README: leave the number of recorded days to the release notes",
      "date": "2026-10-25T19:47:17Z",
-     "url": "https://github.com/kosuke-apps/Kitbag/commit/7f89c6bcf9b578d8f0e786b995ed7a3d73e8b2a0"
+     "url": "https://github.com/tinylevers/Kitbag/commit/7f89c6bcf9b578d8f0e786b995ed7a3d73e8b2a0"
     }
    ]
   },
   {
-   "id": "kosuke-apps/Tapdeck",
-   "owner": "kosuke-apps",
+   "id": "tinylevers/Tapdeck",
+   "owner": "tinylevers",
    "name": "Tapdeck",
-   "url": "https://github.com/kosuke-apps/Tapdeck",
+   "url": "https://github.com/tinylevers/Tapdeck",
    "homepage": null,
    "summary": "Audio routing, mixing and recording for macOS: per-app capture, virtual devices and several outputs per mix",
    "group": "Apps/Mac",
@@ -694,13 +694,13 @@
     0,
     0,
     0,
-    0,
-    13,
-    53,
-    30,
-    0,
+    2,
+    47,
+    39,
     8,
-    15,
+    0,
+    10,
+    13,
     4,
     0,
     0,
@@ -714,7 +714,7 @@
      "tag": "v0.5.0",
      "name": "Tapdeck 0.5.0",
      "publishedAt": "2026-10-17T21:10:34Z",
-     "url": "https://github.com/kosuke-apps/Tapdeck/releases/tag/v0.5.0",
+     "url": "https://github.com/tinylevers/Tapdeck/releases/tag/v0.5.0",
      "prerelease": false
     },
     "history": [
@@ -734,25 +734,25 @@
     {
      "subject": "docs: describe Tapdeck in its own words",
      "date": "2026-10-24T15:27:30Z",
-     "url": "https://github.com/kosuke-apps/Tapdeck/commit/0e30feb59dcbffbc71ab951a88fa5c1d6d7a6f7c"
+     "url": "https://github.com/tinylevers/Tapdeck/commit/0e30feb59dcbffbc71ab951a88fa5c1d6d7a6f7c"
     },
     {
      "subject": "docs: describe what Tapdeck does in the project context file",
      "date": "2026-10-24T15:25:24Z",
-     "url": "https://github.com/kosuke-apps/Tapdeck/commit/58a70c04b5a6d818d3768696025805aba25bb6dd"
+     "url": "https://github.com/tinylevers/Tapdeck/commit/58a70c04b5a6d818d3768696025805aba25bb6dd"
     },
     {
      "subject": "chore(release): version 0.5.0",
      "date": "2026-10-17T21:08:32Z",
-     "url": "https://github.com/kosuke-apps/Tapdeck/commit/c84b344ce4f78ebc9d0863a821492c8fe927f675"
+     "url": "https://github.com/tinylevers/Tapdeck/commit/c84b344ce4f78ebc9d0863a821492c8fe927f675"
     }
    ]
   },
   {
-   "id": "kosuke-apps/NotchShelf",
-   "owner": "kosuke-apps",
+   "id": "tinylevers/NotchShelf",
+   "owner": "tinylevers",
    "name": "NotchShelf",
-   "url": "https://github.com/kosuke-apps/NotchShelf",
+   "url": "https://github.com/tinylevers/NotchShelf",
    "homepage": null,
    "summary": "Opens the menu bar items hidden behind the MacBook notch, from the notch itself.",
    "group": "Apps/Mac",
@@ -843,8 +843,8 @@
     0,
     3,
     0,
-    6,
-    2,
+    7,
+    1,
     0,
     0,
     0,
@@ -858,7 +858,7 @@
      "tag": "v0.1.0",
      "name": "NotchShelf 0.1.0",
      "publishedAt": "2026-10-12T13:53:35Z",
-     "url": "https://github.com/kosuke-apps/NotchShelf/releases/tag/v0.1.0",
+     "url": "https://github.com/tinylevers/NotchShelf/releases/tag/v0.1.0",
      "prerelease": false
     },
     "history": [
@@ -873,25 +873,25 @@
     {
      "subject": "Drop the README note about pre-release permission entries",
      "date": "2026-10-12T13:51:18Z",
-     "url": "https://github.com/kosuke-apps/NotchShelf/commit/8b5b26863e1dd6ca3b70771f3036153381775101"
+     "url": "https://github.com/tinylevers/NotchShelf/commit/8b5b26863e1dd6ca3b70771f3036153381775101"
     },
     {
      "subject": "Describe installing from the dmg in Releases",
      "date": "2026-10-11T23:04:06Z",
-     "url": "https://github.com/kosuke-apps/NotchShelf/commit/6606950841e27f48a208f06bdcb0369f53bacee4"
+     "url": "https://github.com/tinylevers/NotchShelf/commit/6606950841e27f48a208f06bdcb0369f53bacee4"
     },
     {
      "subject": "Describe installing from source until there is a download",
      "date": "2026-10-11T01:02:52Z",
-     "url": "https://github.com/kosuke-apps/NotchShelf/commit/14360f7a8065f9184395e41eaf47c73bef447bc1"
+     "url": "https://github.com/tinylevers/NotchShelf/commit/14360f7a8065f9184395e41eaf47c73bef447bc1"
     }
    ]
   },
   {
-   "id": "kosuke-apps/Paddock",
-   "owner": "kosuke-apps",
+   "id": "tinylevers/Paddock",
+   "owner": "tinylevers",
    "name": "Paddock",
-   "url": "https://github.com/kosuke-apps/Paddock",
+   "url": "https://github.com/tinylevers/Paddock",
    "homepage": null,
    "summary": "Menu bar app that runs the shared local Ollama server: on/off, state at a glance, local-only with cloud features off.",
    "group": "Apps/Mac",
@@ -985,8 +985,8 @@
     0,
     7,
     0,
-    3,
-    2,
+    4,
+    1,
     0,
     0,
     0,
@@ -1000,7 +1000,7 @@
      "tag": "v0.1.0",
      "name": "Paddock 0.1.0",
      "publishedAt": "2026-10-12T13:46:58Z",
-     "url": "https://github.com/kosuke-apps/Paddock/releases/tag/v0.1.0",
+     "url": "https://github.com/tinylevers/Paddock/releases/tag/v0.1.0",
      "prerelease": false
     },
     "history": [
@@ -1015,17 +1015,17 @@
     {
      "subject": "Write Taiyaku with a capital, like its repository",
      "date": "2026-10-13T04:07:36Z",
-     "url": "https://github.com/kosuke-apps/Paddock/commit/eb57683657a13e9807d2813a005a5f0ce4426fec"
+     "url": "https://github.com/tinylevers/Paddock/commit/eb57683657a13e9807d2813a005a5f0ce4426fec"
     },
     {
      "subject": "Ship releases as a verified dmg",
      "date": "2026-10-11T23:05:08Z",
-     "url": "https://github.com/kosuke-apps/Paddock/commit/b1bff47fb67f00eec4ef5df72ed995621bde70d6"
+     "url": "https://github.com/tinylevers/Paddock/commit/b1bff47fb67f00eec4ef5df72ed995621bde70d6"
     },
     {
      "subject": "Use the bundle identifier dev.kosuke.paddock",
      "date": "2026-10-11T01:05:48Z",
-     "url": "https://github.com/kosuke-apps/Paddock/commit/efeb2444b6291da9c41fc536c27d6c5f4aeb24eb"
+     "url": "https://github.com/tinylevers/Paddock/commit/efeb2444b6291da9c41fc536c27d6c5f4aeb24eb"
     }
    ]
   },
@@ -1125,8 +1125,8 @@
     0,
     0,
     0,
-    3,
-    31,
+    34,
+    0,
     0,
     0,
     0,
@@ -1601,8 +1601,8 @@
     0,
     0,
     0,
-    0,
     4,
+    0,
     0,
     0,
     0,
@@ -1789,10 +1789,10 @@
     "cms",
     "i18n",
     "keystatic",
-    "mulitilingual",
     "static-site",
     "tailwind-css",
-    "template"
+    "template",
+    "multilingual"
    ],
    "language": {
     "name": "Astro",
@@ -1861,8 +1861,8 @@
     0,
     0,
     0,
-    0,
-    11,
+    10,
+    1,
     0,
     0,
     0,
@@ -2047,8 +2047,8 @@
     0,
     0,
     0,
-    5,
-    31,
+    36,
+    0,
     0,
     0,
     0
@@ -2146,7 +2146,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-11-02T01:00:09Z",
-   "pushedAt": "2026-11-27T12:42:14Z",
+   "pushedAt": "2026-11-28T11:57:30Z",
    "lastActive": "2026-11-03T08:00:00Z",
    "lastActiveFrom": "contribution",
    "commits": {
@@ -2201,8 +2201,8 @@
     0,
     0,
     0,
-    0,
-    21,
+    6,
+    15,
     19,
     0,
     0,
@@ -2262,46 +2262,9 @@
   "otherLanguageShare": 0.0300689950810921
  },
  "calendar": {
-  "total": 911,
-  "activeDays": 91,
+  "total": 913,
+  "activeDays": 90,
   "weeks": [
-   [
-    {
-     "date": "2025-11-23",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-11-24",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-11-25",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-11-26",
-     "count": 6,
-     "level": 1
-    },
-    {
-     "date": "2025-11-27",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-11-28",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-11-29",
-     "count": 4,
-     "level": 1
-    }
-   ],
    [
     {
      "date": "2025-11-30",
@@ -4222,6 +4185,13 @@
     },
     {
      "date": "2026-11-28",
+     "count": 2,
+     "level": 1
+    }
+   ],
+   [
+    {
+     "date": "2026-11-29",
      "count": 0,
      "level": 0
     }
