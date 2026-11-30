@@ -1,59 +1,59 @@
 {
  "schema": 3,
- "generatedAt": "2026-11-29T12:08:41.082Z",
+ "generatedAt": "2026-11-30T13:56:21.313Z",
  "weekStarts": [
-  "2025-11-30T12:08:41.082Z",
-  "2025-12-07T12:08:41.082Z",
-  "2025-12-14T12:08:41.082Z",
-  "2025-12-21T12:08:41.082Z",
-  "2025-12-28T12:08:41.082Z",
-  "2026-01-04T12:08:41.082Z",
-  "2026-01-11T12:08:41.082Z",
-  "2026-01-18T12:08:41.082Z",
-  "2026-01-25T12:08:41.082Z",
-  "2026-02-01T12:08:41.082Z",
-  "2026-02-08T12:08:41.082Z",
-  "2026-02-15T12:08:41.082Z",
-  "2026-02-22T12:08:41.082Z",
-  "2026-03-01T12:08:41.082Z",
-  "2026-03-08T12:08:41.082Z",
-  "2026-03-15T12:08:41.082Z",
-  "2026-03-22T12:08:41.082Z",
-  "2026-03-29T12:08:41.082Z",
-  "2026-04-05T12:08:41.082Z",
-  "2026-04-12T12:08:41.082Z",
-  "2026-04-19T12:08:41.082Z",
-  "2026-04-26T12:08:41.082Z",
-  "2026-05-03T12:08:41.082Z",
-  "2026-05-10T12:08:41.082Z",
-  "2026-05-17T12:08:41.082Z",
-  "2026-05-24T12:08:41.082Z",
-  "2026-05-31T12:08:41.082Z",
-  "2026-06-07T12:08:41.082Z",
-  "2026-06-14T12:08:41.082Z",
-  "2026-06-21T12:08:41.082Z",
-  "2026-06-28T12:08:41.082Z",
-  "2026-07-05T12:08:41.082Z",
-  "2026-07-12T12:08:41.082Z",
-  "2026-07-19T12:08:41.082Z",
-  "2026-07-26T12:08:41.082Z",
-  "2026-08-02T12:08:41.082Z",
-  "2026-08-09T12:08:41.082Z",
-  "2026-08-16T12:08:41.082Z",
-  "2026-08-23T12:08:41.082Z",
-  "2026-08-30T12:08:41.082Z",
-  "2026-09-06T12:08:41.082Z",
-  "2026-09-13T12:08:41.082Z",
-  "2026-09-20T12:08:41.082Z",
-  "2026-09-27T12:08:41.082Z",
-  "2026-10-04T12:08:41.082Z",
-  "2026-10-11T12:08:41.082Z",
-  "2026-10-18T12:08:41.082Z",
-  "2026-10-25T12:08:41.082Z",
-  "2026-11-01T12:08:41.082Z",
-  "2026-11-08T12:08:41.082Z",
-  "2026-11-15T12:08:41.082Z",
-  "2026-11-22T12:08:41.082Z"
+  "2025-12-01T13:56:21.313Z",
+  "2025-12-08T13:56:21.313Z",
+  "2025-12-15T13:56:21.313Z",
+  "2025-12-22T13:56:21.313Z",
+  "2025-12-29T13:56:21.313Z",
+  "2026-01-05T13:56:21.313Z",
+  "2026-01-12T13:56:21.313Z",
+  "2026-01-19T13:56:21.313Z",
+  "2026-01-26T13:56:21.313Z",
+  "2026-02-02T13:56:21.313Z",
+  "2026-02-09T13:56:21.313Z",
+  "2026-02-16T13:56:21.313Z",
+  "2026-02-23T13:56:21.313Z",
+  "2026-03-02T13:56:21.313Z",
+  "2026-03-09T13:56:21.313Z",
+  "2026-03-16T13:56:21.313Z",
+  "2026-03-23T13:56:21.313Z",
+  "2026-03-30T13:56:21.313Z",
+  "2026-04-06T13:56:21.313Z",
+  "2026-04-13T13:56:21.313Z",
+  "2026-04-20T13:56:21.313Z",
+  "2026-04-27T13:56:21.313Z",
+  "2026-05-04T13:56:21.313Z",
+  "2026-05-11T13:56:21.313Z",
+  "2026-05-18T13:56:21.313Z",
+  "2026-05-25T13:56:21.313Z",
+  "2026-06-01T13:56:21.313Z",
+  "2026-06-08T13:56:21.313Z",
+  "2026-06-15T13:56:21.313Z",
+  "2026-06-22T13:56:21.313Z",
+  "2026-06-29T13:56:21.313Z",
+  "2026-07-06T13:56:21.313Z",
+  "2026-07-13T13:56:21.313Z",
+  "2026-07-20T13:56:21.313Z",
+  "2026-07-27T13:56:21.313Z",
+  "2026-08-03T13:56:21.313Z",
+  "2026-08-10T13:56:21.313Z",
+  "2026-08-17T13:56:21.313Z",
+  "2026-08-24T13:56:21.313Z",
+  "2026-08-31T13:56:21.313Z",
+  "2026-09-07T13:56:21.313Z",
+  "2026-09-14T13:56:21.313Z",
+  "2026-09-21T13:56:21.313Z",
+  "2026-09-28T13:56:21.313Z",
+  "2026-10-05T13:56:21.313Z",
+  "2026-10-12T13:56:21.313Z",
+  "2026-10-19T13:56:21.313Z",
+  "2026-10-26T13:56:21.313Z",
+  "2026-11-02T13:56:21.313Z",
+  "2026-11-09T13:56:21.313Z",
+  "2026-11-16T13:56:21.313Z",
+  "2026-11-23T13:56:21.313Z"
  ],
  "profile": {
   "login": "kosuke-satake",
@@ -240,13 +240,13 @@
     0,
     0,
     30,
-    14,
-    8,
-    13,
-    5,
-    7,
-    1,
+    17,
+    9,
+    10,
     4,
+    8,
+    3,
+    1,
     0
    ],
    "releases": {
@@ -370,13 +370,13 @@
     0,
     0,
     0,
-    17,
     21,
-    13,
+    20,
+    10,
     5,
     5,
-    24,
-    1,
+    25,
+    0,
     0
    ],
    "releases": {
@@ -484,34 +484,34 @@
     {
      "name": "Swift",
      "color": "#F05138",
-     "bytes": 864885,
-     "share": 0.9755449678873316
+     "bytes": 893540,
+     "share": 0.9560718814031747
     },
     {
      "name": "Shell",
      "color": "#89e051",
-     "bytes": 16755,
-     "share": 0.018898762190293784
+     "bytes": 28285,
+     "share": 0.030264446096972486
     },
     {
      "name": "Python",
      "color": "#3572A5",
-     "bytes": 4926,
-     "share": 0.005556269922374645
+     "bytes": 12770,
+     "share": 0.013663672499852878
     }
    ],
-   "license": "MIT",
+   "license": "GPL-3.0",
    "archived": false,
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-10-24T14:49:38Z",
-   "pushedAt": "2026-10-31T15:35:10Z",
-   "lastActive": "2026-10-26T17:52:17Z",
+   "pushedAt": "2026-11-30T01:10:29Z",
+   "lastActive": "2026-11-29T17:52:15Z",
    "lastActiveFrom": "commit",
    "commits": {
-    "last90d": 62,
-    "last52w": 62,
-    "activeDays": 6
+    "last90d": 110,
+    "last52w": 110,
+    "activeDays": 14
    },
    "weekly": [
     0,
@@ -559,34 +559,46 @@
     0,
     0,
     0,
-    33,
-    28,
+    39,
+    23,
+    10,
+    3,
     1,
-    0,
-    0,
-    0,
-    0
+    30,
+    4
    ],
    "releases": {
-    "count": 0,
-    "latest": null,
-    "history": []
+    "count": 1,
+    "latest": {
+     "tag": "v0.8.6",
+     "name": "Kitbag 0.8.6",
+     "publishedAt": "2026-11-30T01:11:20Z",
+     "url": "https://github.com/tinylevers/Kitbag/releases/tag/v0.8.6",
+     "prerelease": false
+    },
+    "history": [
+     {
+      "tag": "v0.8.6",
+      "publishedAt": "2026-11-30T01:11:20Z",
+      "prerelease": false
+     }
+    ]
    },
    "recent": [
     {
-     "subject": "Fix the crash when editing a note: return the system's own Info dictionary",
-     "date": "2026-10-26T17:52:17Z",
-     "url": "https://github.com/tinylevers/Kitbag/commit/395df68fd24573242eaa33702071c5841bee7f5e"
+     "subject": "Restore: make_unsigned_ipa.sh builds the Release file again",
+     "date": "2026-11-29T17:52:15Z",
+     "url": "https://github.com/tinylevers/Kitbag/commit/e3483e549348d896781ec69a394842faa2fdb214"
     },
     {
-     "subject": "README: add the icon, four screenshots and a short overview at the top",
-     "date": "2026-10-26T00:11:12Z",
-     "url": "https://github.com/tinylevers/Kitbag/commit/32d95b8430efd50fa581c1ca3753bcc62f534f99"
+     "subject": "Docs: no references to the author's private folders",
+     "date": "2026-11-29T02:55:01Z",
+     "url": "https://github.com/tinylevers/Kitbag/commit/eda63ecdb8f6b21ebb15c0b3bd943d3cdf71688e"
     },
     {
-     "subject": "README: leave the number of recorded days to the release notes",
-     "date": "2026-10-25T19:47:17Z",
-     "url": "https://github.com/tinylevers/Kitbag/commit/7f89c6bcf9b578d8f0e786b995ed7a3d73e8b2a0"
+     "subject": "Distribution is the App Store only: the unsigned IPA tool is a developer check",
+     "date": "2026-11-29T02:53:46Z",
+     "url": "https://github.com/tinylevers/Kitbag/commit/5923cc660da3b2a55ff351c8c8136ed13c6a9a09"
     }
    ]
   },
@@ -620,39 +632,39 @@
      "name": "Swift",
      "color": "#F05138",
      "bytes": 438155,
-     "share": 0.8510756082163842
+     "share": 0.8509880010410233
     },
     {
      "name": "C",
      "color": "#555555",
      "bytes": 62340,
-     "share": 0.12108969067158744
+     "share": 0.12107722606131938
     },
     {
      "name": "Shell",
      "color": "#89e051",
-     "bytes": 8635,
-     "share": 0.016772689748943817
+     "bytes": 8688,
+     "share": 0.01687390022490765
     },
     {
      "name": "Python",
      "color": "#3572A5",
      "bytes": 5695,
-     "share": 0.011062011363084543
+     "share": 0.011060872672749661
     }
    ],
-   "license": "MIT",
+   "license": "GPL-3.0",
    "archived": false,
    "stars": 1,
    "forks": 1,
    "createdAt": "2026-10-10T15:48:23Z",
-   "pushedAt": "2026-10-24T15:27:32Z",
-   "lastActive": "2026-10-24T15:27:30Z",
+   "pushedAt": "2026-11-30T01:09:56Z",
+   "lastActive": "2026-11-29T02:48:53Z",
    "lastActiveFrom": "commit",
    "commits": {
-    "last90d": 123,
-    "last52w": 123,
-    "activeDays": 15
+    "last90d": 125,
+    "last52w": 125,
+    "activeDays": 17
    },
    "weekly": [
     0,
@@ -705,8 +717,8 @@
     0,
     0,
     0,
-    0,
-    0
+    1,
+    1
    ],
    "releases": {
     "count": 2,
@@ -732,19 +744,19 @@
    },
    "recent": [
     {
+     "subject": "Point the repository links to the tinylevers organization",
+     "date": "2026-11-29T02:48:53Z",
+     "url": "https://github.com/tinylevers/Tapdeck/commit/88cae3f93a9b1662f1bc683ff772cd78d489708b"
+    },
+    {
+     "subject": "Switch to GPL-3.0: LICENSE, README, copyright string, and a copy of the licence in the app",
+     "date": "2026-11-22T18:43:51Z",
+     "url": "https://github.com/tinylevers/Tapdeck/commit/681547050372161b6d48045f98a8f9cd8ace661d"
+    },
+    {
      "subject": "docs: describe Tapdeck in its own words",
      "date": "2026-10-24T15:27:30Z",
      "url": "https://github.com/tinylevers/Tapdeck/commit/0e30feb59dcbffbc71ab951a88fa5c1d6d7a6f7c"
-    },
-    {
-     "subject": "docs: describe what Tapdeck does in the project context file",
-     "date": "2026-10-24T15:25:24Z",
-     "url": "https://github.com/tinylevers/Tapdeck/commit/58a70c04b5a6d818d3768696025805aba25bb6dd"
-    },
-    {
-     "subject": "chore(release): version 0.5.0",
-     "date": "2026-10-17T21:08:32Z",
-     "url": "https://github.com/tinylevers/Tapdeck/commit/c84b344ce4f78ebc9d0863a821492c8fe927f675"
     }
    ]
   },
@@ -776,27 +788,27 @@
      "name": "Swift",
      "color": "#F05138",
      "bytes": 111594,
-     "share": 0.9674214577987378
+     "share": 0.9668431221354866
     },
     {
      "name": "Shell",
      "color": "#89e051",
-     "bytes": 3758,
-     "share": 0.032578542201262224
+     "bytes": 3827,
+     "share": 0.03315687786451339
     }
    ],
-   "license": "MIT",
+   "license": "GPL-3.0",
    "archived": false,
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-10-11T14:59:11Z",
-   "pushedAt": "2026-10-12T13:53:21Z",
-   "lastActive": "2026-10-12T13:51:18Z",
+   "pushedAt": "2026-11-30T01:09:51Z",
+   "lastActive": "2026-11-29T02:48:52Z",
    "lastActiveFrom": "commit",
    "commits": {
-    "last90d": 11,
-    "last52w": 11,
-    "activeDays": 5
+    "last90d": 13,
+    "last52w": 13,
+    "activeDays": 7
    },
    "weekly": [
     0,
@@ -843,14 +855,14 @@
     0,
     3,
     0,
-    7,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
     1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
+    1
    ],
    "releases": {
     "count": 1,
@@ -871,19 +883,19 @@
    },
    "recent": [
     {
+     "subject": "Point the repository links to the tinylevers organization",
+     "date": "2026-11-29T02:48:52Z",
+     "url": "https://github.com/tinylevers/NotchShelf/commit/7e31ae7692c357babbd2e1983dd711e4be5c4654"
+    },
+    {
+     "subject": "Switch to GPL-3.0: LICENSE, README, copyright string, and a copy of the licence in the app",
+     "date": "2026-11-22T18:43:51Z",
+     "url": "https://github.com/tinylevers/NotchShelf/commit/498746fd456039332402ff089b78475d42cb3c8a"
+    },
+    {
      "subject": "Drop the README note about pre-release permission entries",
      "date": "2026-10-12T13:51:18Z",
      "url": "https://github.com/tinylevers/NotchShelf/commit/8b5b26863e1dd6ca3b70771f3036153381775101"
-    },
-    {
-     "subject": "Describe installing from the dmg in Releases",
-     "date": "2026-10-11T23:04:06Z",
-     "url": "https://github.com/tinylevers/NotchShelf/commit/6606950841e27f48a208f06bdcb0369f53bacee4"
-    },
-    {
-     "subject": "Describe installing from source until there is a download",
-     "date": "2026-10-11T01:02:52Z",
-     "url": "https://github.com/tinylevers/NotchShelf/commit/14360f7a8065f9184395e41eaf47c73bef447bc1"
     }
    ]
   },
@@ -918,27 +930,27 @@
      "name": "Swift",
      "color": "#F05138",
      "bytes": 101117,
-     "share": 0.8933938842405662
+     "share": 0.8929757320993323
     },
     {
      "name": "Shell",
      "color": "#89e051",
-     "bytes": 12066,
-     "share": 0.10660611575943384
+     "bytes": 12119,
+     "share": 0.10702426790066763
     }
    ],
-   "license": "MIT",
+   "license": "GPL-3.0",
    "archived": false,
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-10-11T14:59:15Z",
-   "pushedAt": "2026-10-13T04:07:38Z",
-   "lastActive": "2026-10-13T04:07:36Z",
+   "pushedAt": "2026-11-30T01:09:54Z",
+   "lastActive": "2026-11-29T02:48:52Z",
    "lastActiveFrom": "commit",
    "commits": {
-    "last90d": 12,
-    "last52w": 12,
-    "activeDays": 6
+    "last90d": 14,
+    "last52w": 14,
+    "activeDays": 8
    },
    "weekly": [
     0,
@@ -985,14 +997,14 @@
     0,
     7,
     0,
-    4,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
     1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
+    1
    ],
    "releases": {
     "count": 1,
@@ -1013,19 +1025,19 @@
    },
    "recent": [
     {
+     "subject": "Point the repository links to the tinylevers organization",
+     "date": "2026-11-29T02:48:52Z",
+     "url": "https://github.com/tinylevers/Paddock/commit/9b86baa9ec8bf2a892472869422a17537b061dde"
+    },
+    {
+     "subject": "Switch to GPL-3.0: LICENSE, README, copyright string, and a copy of the licence in the app",
+     "date": "2026-11-22T18:43:51Z",
+     "url": "https://github.com/tinylevers/Paddock/commit/c4499f129ea2b04deb125b93c6e9070ff0fd757c"
+    },
+    {
      "subject": "Write Taiyaku with a capital, like its repository",
      "date": "2026-10-13T04:07:36Z",
      "url": "https://github.com/tinylevers/Paddock/commit/eb57683657a13e9807d2813a005a5f0ce4426fec"
-    },
-    {
-     "subject": "Ship releases as a verified dmg",
-     "date": "2026-10-11T23:05:08Z",
-     "url": "https://github.com/tinylevers/Paddock/commit/b1bff47fb67f00eec4ef5df72ed995621bde70d6"
-    },
-    {
-     "subject": "Use the bundle identifier dev.kosuke.paddock",
-     "date": "2026-10-11T01:05:48Z",
-     "url": "https://github.com/tinylevers/Paddock/commit/efeb2444b6291da9c41fc536c27d6c5f4aeb24eb"
     }
    ]
   },
@@ -1133,8 +1145,8 @@
     0,
     0,
     0,
-    0,
-    1
+    1,
+    0
    ],
    "releases": {
     "count": 0,
@@ -1229,8 +1241,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1345,8 +1357,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1459,8 +1471,8 @@
     0,
     0,
     0,
-    3,
-    5,
+    8,
+    0,
     0,
     0,
     0,
@@ -2146,7 +2158,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-11-02T01:00:09Z",
-   "pushedAt": "2026-11-28T11:57:30Z",
+   "pushedAt": "2026-11-29T12:08:42Z",
    "lastActive": "2026-11-03T08:00:00Z",
    "lastActiveFrom": "contribution",
    "commits": {
@@ -2202,8 +2214,8 @@
     0,
     0,
     6,
-    15,
-    19,
+    30,
+    4,
     0,
     0,
     0
@@ -2225,45 +2237,45 @@
  "stats": {
   "projects": 15,
   "released": 8,
-  "releases": 16,
+  "releases": 17,
   "active90": 9,
   "languages": [
    {
     "name": "Swift",
     "color": "#F05138",
-    "share": 0.7186450234473529
+    "share": 0.717552361513236
    },
    {
     "name": "JavaScript",
     "color": "#f1e05a",
-    "share": 0.14785928163284245
+    "share": 0.1465583939494214
    },
    {
     "name": "Astro",
     "color": "#ff5a03",
-    "share": 0.031202187130628466
+    "share": 0.030927665704000507
    },
    {
     "name": "TypeScript",
     "color": "#3178c6",
-    "share": 0.03109280850251267
+    "share": 0.030819249405124878
    },
    {
     "name": "Python",
     "color": "#3572A5",
-    "share": 0.023940109124516152
+    "share": 0.02516115973316449
    },
    {
     "name": "CSS",
     "color": "#663399",
-    "share": 0.01719159508105527
+    "share": 0.017040340901727926
    }
   ],
-  "otherLanguageShare": 0.0300689950810921
+  "otherLanguageShare": 0.03194082879332477
  },
  "calendar": {
-  "total": 913,
-  "activeDays": 90,
+  "total": 986,
+  "activeDays": 91,
   "weeks": [
    [
     {
@@ -2928,7 +2940,7 @@
     {
      "date": "2026-04-04",
      "count": 25,
-     "level": 3
+     "level": 2
     }
    ],
    [
@@ -2992,7 +3004,7 @@
     {
      "date": "2026-04-16",
      "count": 25,
-     "level": 3
+     "level": 2
     },
     {
      "date": "2026-04-17",
@@ -3907,7 +3919,7 @@
     {
      "date": "2026-10-06",
      "count": 13,
-     "level": 2
+     "level": 1
     },
     {
      "date": "2026-10-07",
@@ -3927,7 +3939,7 @@
     {
      "date": "2026-10-10",
      "count": 26,
-     "level": 3
+     "level": 2
     }
    ],
    [
@@ -3939,7 +3951,7 @@
     {
      "date": "2026-10-12",
      "count": 13,
-     "level": 2
+     "level": 1
     },
     {
      "date": "2026-10-13",
@@ -4037,14 +4049,14 @@
     },
     {
      "date": "2026-10-31",
-     "count": 23,
+     "count": 27,
      "level": 2
     }
    ],
    [
     {
      "date": "2026-11-01",
-     "count": 49,
+     "count": 55,
      "level": 4
     },
     {
@@ -4074,8 +4086,8 @@
     },
     {
      "date": "2026-11-07",
-     "count": 12,
-     "level": 1
+     "count": 15,
+     "level": 2
     }
    ],
    [
@@ -4118,7 +4130,7 @@
    [
     {
      "date": "2026-11-15",
-     "count": 18,
+     "count": 19,
      "level": 2
     },
     {
@@ -4148,15 +4160,15 @@
     },
     {
      "date": "2026-11-21",
-     "count": 1,
+     "count": 4,
      "level": 1
     }
    ],
    [
     {
      "date": "2026-11-22",
-     "count": 3,
-     "level": 1
+     "count": 33,
+     "level": 3
     },
     {
      "date": "2026-11-23",
@@ -4185,13 +4197,18 @@
     },
     {
      "date": "2026-11-28",
-     "count": 2,
-     "level": 1
+     "count": 16,
+     "level": 2
     }
    ],
    [
     {
      "date": "2026-11-29",
+     "count": 22,
+     "level": 2
+    },
+    {
+     "date": "2026-11-30",
      "count": 0,
      "level": 0
     }
