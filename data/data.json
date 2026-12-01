@@ -1,59 +1,59 @@
 {
  "schema": 3,
- "generatedAt": "2026-11-30T13:56:21.313Z",
+ "generatedAt": "2026-12-01T21:27:56.506Z",
  "weekStarts": [
-  "2025-12-01T13:56:21.313Z",
-  "2025-12-08T13:56:21.313Z",
-  "2025-12-15T13:56:21.313Z",
-  "2025-12-22T13:56:21.313Z",
-  "2025-12-29T13:56:21.313Z",
-  "2026-01-05T13:56:21.313Z",
-  "2026-01-12T13:56:21.313Z",
-  "2026-01-19T13:56:21.313Z",
-  "2026-01-26T13:56:21.313Z",
-  "2026-02-02T13:56:21.313Z",
-  "2026-02-09T13:56:21.313Z",
-  "2026-02-16T13:56:21.313Z",
-  "2026-02-23T13:56:21.313Z",
-  "2026-03-02T13:56:21.313Z",
-  "2026-03-09T13:56:21.313Z",
-  "2026-03-16T13:56:21.313Z",
-  "2026-03-23T13:56:21.313Z",
-  "2026-03-30T13:56:21.313Z",
-  "2026-04-06T13:56:21.313Z",
-  "2026-04-13T13:56:21.313Z",
-  "2026-04-20T13:56:21.313Z",
-  "2026-04-27T13:56:21.313Z",
-  "2026-05-04T13:56:21.313Z",
-  "2026-05-11T13:56:21.313Z",
-  "2026-05-18T13:56:21.313Z",
-  "2026-05-25T13:56:21.313Z",
-  "2026-06-01T13:56:21.313Z",
-  "2026-06-08T13:56:21.313Z",
-  "2026-06-15T13:56:21.313Z",
-  "2026-06-22T13:56:21.313Z",
-  "2026-06-29T13:56:21.313Z",
-  "2026-07-06T13:56:21.313Z",
-  "2026-07-13T13:56:21.313Z",
-  "2026-07-20T13:56:21.313Z",
-  "2026-07-27T13:56:21.313Z",
-  "2026-08-03T13:56:21.313Z",
-  "2026-08-10T13:56:21.313Z",
-  "2026-08-17T13:56:21.313Z",
-  "2026-08-24T13:56:21.313Z",
-  "2026-08-31T13:56:21.313Z",
-  "2026-09-07T13:56:21.313Z",
-  "2026-09-14T13:56:21.313Z",
-  "2026-09-21T13:56:21.313Z",
-  "2026-09-28T13:56:21.313Z",
-  "2026-10-05T13:56:21.313Z",
-  "2026-10-12T13:56:21.313Z",
-  "2026-10-19T13:56:21.313Z",
-  "2026-10-26T13:56:21.313Z",
-  "2026-11-02T13:56:21.313Z",
-  "2026-11-09T13:56:21.313Z",
-  "2026-11-16T13:56:21.313Z",
-  "2026-11-23T13:56:21.313Z"
+  "2025-12-02T21:27:56.506Z",
+  "2025-12-09T21:27:56.506Z",
+  "2025-12-16T21:27:56.506Z",
+  "2025-12-23T21:27:56.506Z",
+  "2025-12-30T21:27:56.506Z",
+  "2026-01-06T21:27:56.506Z",
+  "2026-01-13T21:27:56.506Z",
+  "2026-01-20T21:27:56.506Z",
+  "2026-01-27T21:27:56.506Z",
+  "2026-02-03T21:27:56.506Z",
+  "2026-02-10T21:27:56.506Z",
+  "2026-02-17T21:27:56.506Z",
+  "2026-02-24T21:27:56.506Z",
+  "2026-03-03T21:27:56.506Z",
+  "2026-03-10T21:27:56.506Z",
+  "2026-03-17T21:27:56.506Z",
+  "2026-03-24T21:27:56.506Z",
+  "2026-03-31T21:27:56.506Z",
+  "2026-04-07T21:27:56.506Z",
+  "2026-04-14T21:27:56.506Z",
+  "2026-04-21T21:27:56.506Z",
+  "2026-04-28T21:27:56.506Z",
+  "2026-05-05T21:27:56.506Z",
+  "2026-05-12T21:27:56.506Z",
+  "2026-05-19T21:27:56.506Z",
+  "2026-05-26T21:27:56.506Z",
+  "2026-06-02T21:27:56.506Z",
+  "2026-06-09T21:27:56.506Z",
+  "2026-06-16T21:27:56.506Z",
+  "2026-06-23T21:27:56.506Z",
+  "2026-06-30T21:27:56.506Z",
+  "2026-07-07T21:27:56.506Z",
+  "2026-07-14T21:27:56.506Z",
+  "2026-07-21T21:27:56.506Z",
+  "2026-07-28T21:27:56.506Z",
+  "2026-08-04T21:27:56.506Z",
+  "2026-08-11T21:27:56.506Z",
+  "2026-08-18T21:27:56.506Z",
+  "2026-08-25T21:27:56.506Z",
+  "2026-09-01T21:27:56.506Z",
+  "2026-09-08T21:27:56.506Z",
+  "2026-09-15T21:27:56.506Z",
+  "2026-09-22T21:27:56.506Z",
+  "2026-09-29T21:27:56.506Z",
+  "2026-10-06T21:27:56.506Z",
+  "2026-10-13T21:27:56.506Z",
+  "2026-10-20T21:27:56.506Z",
+  "2026-10-27T21:27:56.506Z",
+  "2026-11-03T21:27:56.506Z",
+  "2026-11-10T21:27:56.506Z",
+  "2026-11-17T21:27:56.506Z",
+  "2026-11-24T21:27:56.506Z"
  ],
  "profile": {
   "login": "kosuke-satake",
@@ -154,46 +154,46 @@
     {
      "name": "Swift",
      "color": "#F05138",
-     "bytes": 1066577,
-     "share": 0.9624165785379903
+     "bytes": 1125591,
+     "share": 0.9623248847098895
     },
     {
      "name": "Python",
      "color": "#3572A5",
      "bytes": 13900,
-     "share": 0.012542545396795605
+     "share": 0.01188381561105896
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 10924,
+     "share": 0.009339482139223603
     },
     {
      "name": "JavaScript",
      "color": "#f1e05a",
      "bytes": 9623,
-     "share": 0.008683231248443462
+     "share": 0.00822719119605902
     },
     {
      "name": "TypeScript",
      "color": "#3178c6",
      "bytes": 9620,
-     "share": 0.008680524224257103
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 8508,
-     "share": 0.007677120592513454
+     "share": 0.008224626343768863
     }
    ],
-   "license": "MIT",
+   "license": "GPL-3.0",
    "archived": false,
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-10-25T17:03:42Z",
-   "pushedAt": "2026-11-21T21:07:31Z",
-   "lastActive": "2026-11-17T17:18:57Z",
+   "pushedAt": "2026-11-30T13:59:31Z",
+   "lastActive": "2026-11-30T01:29:54Z",
    "lastActiveFrom": "commit",
    "commits": {
-    "last90d": 82,
-    "last52w": 82,
-    "activeDays": 18
+    "last90d": 109,
+    "last52w": 109,
+    "activeDays": 22
    },
    "weekly": [
     0,
@@ -239,15 +239,15 @@
     0,
     0,
     0,
-    30,
-    17,
-    9,
+    37,
+    11,
+    8,
     10,
     4,
     8,
-    3,
-    1,
-    0
+    4,
+    7,
+    20
    ],
    "releases": {
     "count": 0,
@@ -256,19 +256,19 @@
    },
    "recent": [
     {
-     "subject": "Point the links at the renamed repository, and send privacy questions to Discussions",
-     "date": "2026-11-17T17:18:57Z",
-     "url": "https://github.com/tinylevers/Routeline/commit/b6016cb266554505140956a3046024d4ad6aaa41"
+     "subject": "Give the launch screen the colour of the map",
+     "date": "2026-11-30T01:29:54Z",
+     "url": "https://github.com/tinylevers/Routeline/commit/9dbcf3d03c082a5df073ce719348968a5a3f9012"
     },
     {
-     "subject": "Use the new name for every identifier, and document moving the local setup",
-     "date": "2026-11-17T00:32:49Z",
-     "url": "https://github.com/tinylevers/Routeline/commit/5f6ec9ed2d10a53aca4cc623aa44bb11d41716c8"
+     "subject": "Point the privacy contact line at the support form",
+     "date": "2026-11-30T01:23:36Z",
+     "url": "https://github.com/tinylevers/Routeline/commit/80df728bb8fd31625138c99e30f4cc3fa845a7b5"
     },
     {
-     "subject": "Use the new name in the sentences about the licence",
-     "date": "2026-11-16T19:22:57Z",
-     "url": "https://github.com/tinylevers/Routeline/commit/2517492cdc3bfd31293ce29dad05f671c112c94a"
+     "subject": "Say so when location is off, and show that the first launch is loading",
+     "date": "2026-11-30T01:23:09Z",
+     "url": "https://github.com/tinylevers/Routeline/commit/cb0433a52c2c26ef06fa21351b50d711c8132c4a"
     }
    ]
   },
@@ -302,28 +302,28 @@
     {
      "name": "Swift",
      "color": "#F05138",
-     "bytes": 1320401,
-     "share": 0.9658782763138356
+     "bytes": 1339290,
+     "share": 0.9663433232126158
     },
     {
      "name": "Python",
      "color": "#3572A5",
      "bytes": 46646,
-     "share": 0.03412172368616441
+     "share": 0.03365667678738412
     }
    ],
-   "license": "MIT",
+   "license": "GPL-3.0",
    "archived": false,
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-10-19T18:00:31Z",
-   "pushedAt": "2026-11-16T13:59:05Z",
-   "lastActive": "2026-11-16T13:33:10Z",
+   "pushedAt": "2026-11-30T13:59:34Z",
+   "lastActive": "2026-11-30T01:14:49Z",
    "lastActiveFrom": "commit",
    "commits": {
-    "last90d": 86,
-    "last52w": 86,
-    "activeDays": 17
+    "last90d": 100,
+    "last52w": 100,
+    "activeDays": 21
    },
    "weekly": [
     0,
@@ -369,15 +369,15 @@
     0,
     0,
     0,
-    0,
-    21,
-    20,
+    6,
+    16,
+    19,
     10,
     5,
     5,
     25,
-    0,
-    0
+    10,
+    4
    ],
    "releases": {
     "count": 8,
@@ -433,19 +433,19 @@
    },
    "recent": [
     {
-     "subject": "Version 1.1.1: the mode chip is always shown; long names fit their keys",
-     "date": "2026-11-16T13:33:10Z",
-     "url": "https://github.com/tinylevers/Mantissa/commit/6c40038ba8c715b7e573b4015e2c14720b408efc"
+     "subject": "Point the privacy contact line at the support form",
+     "date": "2026-11-30T01:14:49Z",
+     "url": "https://github.com/tinylevers/Mantissa/commit/e07a38d0c10c58c9b4a6a97a5a662a4275db6ad8"
     },
     {
-     "subject": "Keyboard modes: Standard, Matrices, Statistics and probability",
-     "date": "2026-11-15T20:53:02Z",
-     "url": "https://github.com/tinylevers/Mantissa/commit/d8e99f216d6f2d2dfc402210b099acde2905d7a8"
+     "subject": "Say in PRIVACY.md that there is nothing to withdraw or to ask to have deleted",
+     "date": "2026-11-29T20:22:13Z",
+     "url": "https://github.com/tinylevers/Mantissa/commit/268c07f283dac8c7cad301347a0a5db5d37668c5"
     },
     {
-     "subject": "Data keys start at three rows",
-     "date": "2026-11-15T20:33:42Z",
-     "url": "https://github.com/tinylevers/Mantissa/commit/6c308615117445b37a53b240be227f9c6ef59452"
+     "subject": "Add Privacy Policy and Support to About in Settings",
+     "date": "2026-11-29T20:15:12Z",
+     "url": "https://github.com/tinylevers/Mantissa/commit/3f3ec0738ed5dadba18218ab54e99405b0c5c881"
     }
    ]
   },
@@ -484,20 +484,20 @@
     {
      "name": "Swift",
      "color": "#F05138",
-     "bytes": 893540,
-     "share": 0.9560718814031747
+     "bytes": 893652,
+     "share": 0.9560771450304748
     },
     {
      "name": "Shell",
      "color": "#89e051",
      "bytes": 28285,
-     "share": 0.030264446096972486
+     "share": 0.03026081970071905
     },
     {
      "name": "Python",
      "color": "#3572A5",
      "bytes": 12770,
-     "share": 0.013663672499852878
+     "share": 0.01366203526880616
     }
    ],
    "license": "GPL-3.0",
@@ -505,12 +505,12 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-10-24T14:49:38Z",
-   "pushedAt": "2026-11-30T01:10:29Z",
-   "lastActive": "2026-11-29T17:52:15Z",
+   "pushedAt": "2026-11-30T13:56:30Z",
+   "lastActive": "2026-11-30T01:18:12Z",
    "lastActiveFrom": "commit",
    "commits": {
-    "last90d": 110,
-    "last52w": 110,
+    "last90d": 115,
+    "last52w": 115,
     "activeDays": 14
    },
    "weekly": [
@@ -565,18 +565,23 @@
     3,
     1,
     30,
-    4
+    9
    ],
    "releases": {
-    "count": 1,
+    "count": 2,
     "latest": {
-     "tag": "v0.8.6",
-     "name": "Kitbag 0.8.6",
-     "publishedAt": "2026-11-30T01:11:20Z",
-     "url": "https://github.com/tinylevers/Kitbag/releases/tag/v0.8.6",
+     "tag": "v0.8.7",
+     "name": "Kitbag 0.8.7",
+     "publishedAt": "2026-11-30T13:57:11Z",
+     "url": "https://github.com/tinylevers/Kitbag/releases/tag/v0.8.7",
      "prerelease": false
     },
     "history": [
+     {
+      "tag": "v0.8.7",
+      "publishedAt": "2026-11-30T13:57:11Z",
+      "prerelease": false
+     },
      {
       "tag": "v0.8.6",
       "publishedAt": "2026-11-30T01:11:20Z",
@@ -586,19 +591,19 @@
    },
    "recent": [
     {
-     "subject": "Restore: make_unsigned_ipa.sh builds the Release file again",
-     "date": "2026-11-29T17:52:15Z",
-     "url": "https://github.com/tinylevers/Kitbag/commit/e3483e549348d896781ec69a394842faa2fdb214"
+     "subject": "PRIVACY.md: the contact line names the contact form",
+     "date": "2026-11-30T01:18:12Z",
+     "url": "https://github.com/tinylevers/Kitbag/commit/19017d873cd63bc1c9aa473aa69b5ec582bd38b5"
     },
     {
-     "subject": "Docs: no references to the author's private folders",
-     "date": "2026-11-29T02:55:01Z",
-     "url": "https://github.com/tinylevers/Kitbag/commit/eda63ecdb8f6b21ebb15c0b3bd943d3cdf71688e"
+     "subject": "Version 0.8.7: the support page is the contact",
+     "date": "2026-11-30T01:16:05Z",
+     "url": "https://github.com/tinylevers/Kitbag/commit/d52f26b43cb92ca3fcd21066e701e84c2303cfd7"
     },
     {
-     "subject": "Distribution is the App Store only: the unsigned IPA tool is a developer check",
-     "date": "2026-11-29T02:53:46Z",
-     "url": "https://github.com/tinylevers/Kitbag/commit/5923cc660da3b2a55ff351c8c8136ed13c6a9a09"
+     "subject": "PRIVACY.md: keeping, deleting and withdrawing (guideline 5.1.1(i))",
+     "date": "2026-11-29T20:22:45Z",
+     "url": "https://github.com/tinylevers/Kitbag/commit/fbde1158fc0a75e7510a0035f72244a9e17e463f"
     }
    ]
   },
@@ -711,8 +716,8 @@
     39,
     8,
     0,
-    10,
-    13,
+    14,
+    9,
     4,
     0,
     0,
@@ -1873,8 +1878,8 @@
     0,
     0,
     0,
-    10,
-    1,
+    11,
+    0,
     0,
     0,
     0,
@@ -2158,7 +2163,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-11-02T01:00:09Z",
-   "pushedAt": "2026-11-29T12:08:42Z",
+   "pushedAt": "2026-11-30T13:56:22Z",
    "lastActive": "2026-11-03T08:00:00Z",
    "lastActiveFrom": "contribution",
    "commits": {
@@ -2214,8 +2219,8 @@
     0,
     0,
     6,
-    30,
-    4,
+    34,
+    0,
     0,
     0,
     0
@@ -2237,45 +2242,45 @@
  "stats": {
   "projects": 15,
   "released": 8,
-  "releases": 17,
+  "releases": 18,
   "active90": 9,
   "languages": [
    {
     "name": "Swift",
     "color": "#F05138",
-    "share": 0.717552361513236
+    "share": 0.7212041705880152
    },
    {
     "name": "JavaScript",
     "color": "#f1e05a",
-    "share": 0.1465583939494214
+    "share": 0.1444380167905669
    },
    {
     "name": "Astro",
     "color": "#ff5a03",
-    "share": 0.030927665704000507
+    "share": 0.030480210500867733
    },
    {
     "name": "TypeScript",
     "color": "#3178c6",
-    "share": 0.030819249405124878
+    "share": 0.030373362747044958
    },
    {
     "name": "Python",
     "color": "#3572A5",
-    "share": 0.02516115973316449
+    "share": 0.024797133170435477
    },
    {
     "name": "CSS",
     "color": "#663399",
-    "share": 0.017040340901727926
+    "share": 0.016793804701013364
    }
   ],
-  "otherLanguageShare": 0.03194082879332477
+  "otherLanguageShare": 0.03191330150205637
  },
  "calendar": {
-  "total": 986,
-  "activeDays": 91,
+  "total": 1033,
+  "activeDays": 92,
   "weeks": [
    [
     {
@@ -4160,15 +4165,15 @@
     },
     {
      "date": "2026-11-21",
-     "count": 4,
+     "count": 9,
      "level": 1
     }
    ],
    [
     {
      "date": "2026-11-22",
-     "count": 33,
-     "level": 3
+     "count": 45,
+     "level": 4
     },
     {
      "date": "2026-11-23",
@@ -4197,18 +4202,23 @@
     },
     {
      "date": "2026-11-28",
-     "count": 16,
+     "count": 20,
      "level": 2
     }
    ],
    [
     {
      "date": "2026-11-29",
-     "count": 22,
-     "level": 2
+     "count": 47,
+     "level": 4
     },
     {
      "date": "2026-11-30",
+     "count": 1,
+     "level": 1
+    },
+    {
+     "date": "2026-12-01",
      "count": 0,
      "level": 0
     }
