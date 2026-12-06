@@ -1,59 +1,59 @@
 {
  "schema": 3,
- "generatedAt": "2026-12-05T12:12:26.371Z",
+ "generatedAt": "2026-12-06T12:09:52.301Z",
  "weekStarts": [
-  "2025-12-06T12:12:26.371Z",
-  "2025-12-13T12:12:26.371Z",
-  "2025-12-20T12:12:26.371Z",
-  "2025-12-27T12:12:26.371Z",
-  "2026-01-03T12:12:26.371Z",
-  "2026-01-10T12:12:26.371Z",
-  "2026-01-17T12:12:26.371Z",
-  "2026-01-24T12:12:26.371Z",
-  "2026-01-31T12:12:26.371Z",
-  "2026-02-07T12:12:26.371Z",
-  "2026-02-14T12:12:26.371Z",
-  "2026-02-21T12:12:26.371Z",
-  "2026-02-28T12:12:26.371Z",
-  "2026-03-07T12:12:26.371Z",
-  "2026-03-14T12:12:26.371Z",
-  "2026-03-21T12:12:26.371Z",
-  "2026-03-28T12:12:26.371Z",
-  "2026-04-04T12:12:26.371Z",
-  "2026-04-11T12:12:26.371Z",
-  "2026-04-18T12:12:26.371Z",
-  "2026-04-25T12:12:26.371Z",
-  "2026-05-02T12:12:26.371Z",
-  "2026-05-09T12:12:26.371Z",
-  "2026-05-16T12:12:26.371Z",
-  "2026-05-23T12:12:26.371Z",
-  "2026-05-30T12:12:26.371Z",
-  "2026-06-06T12:12:26.371Z",
-  "2026-06-13T12:12:26.371Z",
-  "2026-06-20T12:12:26.371Z",
-  "2026-06-27T12:12:26.371Z",
-  "2026-07-04T12:12:26.371Z",
-  "2026-07-11T12:12:26.371Z",
-  "2026-07-18T12:12:26.371Z",
-  "2026-07-25T12:12:26.371Z",
-  "2026-08-01T12:12:26.371Z",
-  "2026-08-08T12:12:26.371Z",
-  "2026-08-15T12:12:26.371Z",
-  "2026-08-22T12:12:26.371Z",
-  "2026-08-29T12:12:26.371Z",
-  "2026-09-05T12:12:26.371Z",
-  "2026-09-12T12:12:26.371Z",
-  "2026-09-19T12:12:26.371Z",
-  "2026-09-26T12:12:26.371Z",
-  "2026-10-03T12:12:26.371Z",
-  "2026-10-10T12:12:26.371Z",
-  "2026-10-17T12:12:26.371Z",
-  "2026-10-24T12:12:26.371Z",
-  "2026-10-31T12:12:26.371Z",
-  "2026-11-07T12:12:26.371Z",
-  "2026-11-14T12:12:26.371Z",
-  "2026-11-21T12:12:26.371Z",
-  "2026-11-28T12:12:26.371Z"
+  "2025-12-07T12:09:52.301Z",
+  "2025-12-14T12:09:52.301Z",
+  "2025-12-21T12:09:52.301Z",
+  "2025-12-28T12:09:52.301Z",
+  "2026-01-04T12:09:52.301Z",
+  "2026-01-11T12:09:52.301Z",
+  "2026-01-18T12:09:52.301Z",
+  "2026-01-25T12:09:52.301Z",
+  "2026-02-01T12:09:52.301Z",
+  "2026-02-08T12:09:52.301Z",
+  "2026-02-15T12:09:52.301Z",
+  "2026-02-22T12:09:52.301Z",
+  "2026-03-01T12:09:52.301Z",
+  "2026-03-08T12:09:52.301Z",
+  "2026-03-15T12:09:52.301Z",
+  "2026-03-22T12:09:52.301Z",
+  "2026-03-29T12:09:52.301Z",
+  "2026-04-05T12:09:52.301Z",
+  "2026-04-12T12:09:52.301Z",
+  "2026-04-19T12:09:52.301Z",
+  "2026-04-26T12:09:52.301Z",
+  "2026-05-03T12:09:52.301Z",
+  "2026-05-10T12:09:52.301Z",
+  "2026-05-17T12:09:52.301Z",
+  "2026-05-24T12:09:52.301Z",
+  "2026-05-31T12:09:52.301Z",
+  "2026-06-07T12:09:52.301Z",
+  "2026-06-14T12:09:52.301Z",
+  "2026-06-21T12:09:52.301Z",
+  "2026-06-28T12:09:52.301Z",
+  "2026-07-05T12:09:52.301Z",
+  "2026-07-12T12:09:52.301Z",
+  "2026-07-19T12:09:52.301Z",
+  "2026-07-26T12:09:52.301Z",
+  "2026-08-02T12:09:52.301Z",
+  "2026-08-09T12:09:52.301Z",
+  "2026-08-16T12:09:52.301Z",
+  "2026-08-23T12:09:52.301Z",
+  "2026-08-30T12:09:52.301Z",
+  "2026-09-06T12:09:52.301Z",
+  "2026-09-13T12:09:52.301Z",
+  "2026-09-20T12:09:52.301Z",
+  "2026-09-27T12:09:52.301Z",
+  "2026-10-04T12:09:52.301Z",
+  "2026-10-11T12:09:52.301Z",
+  "2026-10-18T12:09:52.301Z",
+  "2026-10-25T12:09:52.301Z",
+  "2026-11-01T12:09:52.301Z",
+  "2026-11-08T12:09:52.301Z",
+  "2026-11-15T12:09:52.301Z",
+  "2026-11-22T12:09:52.301Z",
+  "2026-11-29T12:09:52.301Z"
  ],
  "profile": {
   "login": "kosuke-satake",
@@ -123,7 +123,7 @@
    "owner": "tinylevers",
    "name": "Routeline",
    "url": "https://github.com/tinylevers/Routeline",
-   "homepage": null,
+   "homepage": "https://tinylevers.pages.dev/routeline/",
    "summary": "Live Madison, WI bus map for iPhone: offline map with every route and stop, live buses, trip planner with transfers, and punctuality measured from its own recordings.",
    "group": "Apps/iPhone",
    "status": "released",
@@ -187,12 +187,142 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-10-25T17:03:42Z",
-   "pushedAt": "2026-11-30T13:59:31Z",
-   "lastActive": "2026-11-30T01:29:54Z",
+   "pushedAt": "2026-12-05T17:13:31Z",
+   "lastActive": "2026-12-05T17:12:57Z",
    "lastActiveFrom": "commit",
    "commits": {
-    "last90d": 109,
-    "last52w": 109,
+    "last90d": 110,
+    "last52w": 110,
+    "activeDays": 23
+   },
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    30,
+    14,
+    8,
+    13,
+    5,
+    7,
+    1,
+    11,
+    20,
+    1
+   ],
+   "releases": {
+    "count": 0,
+    "latest": null,
+    "history": []
+   },
+   "recent": [
+    {
+     "subject": "Link the website from the README",
+     "date": "2026-12-05T17:12:57Z",
+     "url": "https://github.com/tinylevers/Routeline/commit/33a7d99087b30488004e1bc0d85583390199a96f"
+    },
+    {
+     "subject": "Give the launch screen the colour of the map",
+     "date": "2026-11-30T01:29:54Z",
+     "url": "https://github.com/tinylevers/Routeline/commit/9dbcf3d03c082a5df073ce719348968a5a3f9012"
+    },
+    {
+     "subject": "Point the privacy contact line at the support form",
+     "date": "2026-11-30T01:23:36Z",
+     "url": "https://github.com/tinylevers/Routeline/commit/80df728bb8fd31625138c99e30f4cc3fa845a7b5"
+    }
+   ]
+  },
+  {
+   "id": "tinylevers/Mantissa",
+   "owner": "tinylevers",
+   "name": "Mantissa",
+   "url": "https://github.com/tinylevers/Mantissa",
+   "homepage": "https://tinylevers.pages.dev/mantissa/",
+   "summary": "Offline scientific and graphing calculator for iPhone: exact answers, equations, calculus and graphs. No ads, no accounts, no network.",
+   "group": "Apps/iPhone",
+   "status": "released",
+   "featured": true,
+   "tags": [
+    "swift",
+    "calculator",
+    "offline"
+   ],
+   "topics": [
+    "calculator",
+    "ios",
+    "offline",
+    "swift",
+    "swiftui"
+   ],
+   "language": {
+    "name": "Swift",
+    "color": "#F05138"
+   },
+   "languages": [
+    {
+     "name": "Swift",
+     "color": "#F05138",
+     "bytes": 1339290,
+     "share": 0.9663433232126158
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 46646,
+     "share": 0.03365667678738412
+    }
+   ],
+   "license": "GPL-3.0",
+   "archived": false,
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-10-19T18:00:31Z",
+   "pushedAt": "2026-12-05T22:01:48Z",
+   "lastActive": "2026-12-05T17:15:05Z",
+   "lastActiveFrom": "commit",
+   "commits": {
+    "last90d": 101,
+    "last52w": 101,
     "activeDays": 22
    },
    "weekly": [
@@ -238,146 +368,16 @@
     0,
     0,
     0,
-    15,
-    27,
-    6,
-    14,
-    5,
-    10,
-    1,
-    7,
-    7,
-    17
-   ],
-   "releases": {
-    "count": 0,
-    "latest": null,
-    "history": []
-   },
-   "recent": [
-    {
-     "subject": "Give the launch screen the colour of the map",
-     "date": "2026-11-30T01:29:54Z",
-     "url": "https://github.com/tinylevers/Routeline/commit/9dbcf3d03c082a5df073ce719348968a5a3f9012"
-    },
-    {
-     "subject": "Point the privacy contact line at the support form",
-     "date": "2026-11-30T01:23:36Z",
-     "url": "https://github.com/tinylevers/Routeline/commit/80df728bb8fd31625138c99e30f4cc3fa845a7b5"
-    },
-    {
-     "subject": "Say so when location is off, and show that the first launch is loading",
-     "date": "2026-11-30T01:23:09Z",
-     "url": "https://github.com/tinylevers/Routeline/commit/cb0433a52c2c26ef06fa21351b50d711c8132c4a"
-    }
-   ]
-  },
-  {
-   "id": "tinylevers/Mantissa",
-   "owner": "tinylevers",
-   "name": "Mantissa",
-   "url": "https://github.com/tinylevers/Mantissa",
-   "homepage": null,
-   "summary": "Offline scientific and graphing calculator for iPhone: exact answers, equations, calculus and graphs. No ads, no accounts, no network.",
-   "group": "Apps/iPhone",
-   "status": "released",
-   "featured": true,
-   "tags": [
-    "swift",
-    "calculator",
-    "offline"
-   ],
-   "topics": [
-    "calculator",
-    "ios",
-    "offline",
-    "swift",
-    "swiftui"
-   ],
-   "language": {
-    "name": "Swift",
-    "color": "#F05138"
-   },
-   "languages": [
-    {
-     "name": "Swift",
-     "color": "#F05138",
-     "bytes": 1339290,
-     "share": 0.9663433232126158
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 46646,
-     "share": 0.03365667678738412
-    }
-   ],
-   "license": "GPL-3.0",
-   "archived": false,
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-10-19T18:00:31Z",
-   "pushedAt": "2026-11-30T13:59:34Z",
-   "lastActive": "2026-11-30T01:14:49Z",
-   "lastActiveFrom": "commit",
-   "commits": {
-    "last90d": 100,
-    "last52w": 100,
-    "activeDays": 21
-   },
-   "weekly": [
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    11,
-    20,
     17,
-    4,
-    9,
-    6,
     21,
-    9,
-    3
+    13,
+    5,
+    5,
+    24,
+    11,
+    4,
+    1
    ],
    "releases": {
     "count": 8,
@@ -433,6 +433,11 @@
    },
    "recent": [
     {
+     "subject": "Link the app's page on the website from the README",
+     "date": "2026-12-05T17:15:05Z",
+     "url": "https://github.com/tinylevers/Mantissa/commit/5d10428e2119061368aec57025d5985f2c213996"
+    },
+    {
      "subject": "Point the privacy contact line at the support form",
      "date": "2026-11-30T01:14:49Z",
      "url": "https://github.com/tinylevers/Mantissa/commit/e07a38d0c10c58c9b4a6a97a5a662a4275db6ad8"
@@ -441,11 +446,6 @@
      "subject": "Say in PRIVACY.md that there is nothing to withdraw or to ask to have deleted",
      "date": "2026-11-29T20:22:13Z",
      "url": "https://github.com/tinylevers/Mantissa/commit/268c07f283dac8c7cad301347a0a5db5d37668c5"
-    },
-    {
-     "subject": "Add Privacy Policy and Support to About in Settings",
-     "date": "2026-11-29T20:15:12Z",
-     "url": "https://github.com/tinylevers/Mantissa/commit/3f3ec0738ed5dadba18218ab54e99405b0c5c881"
     }
    ]
   },
@@ -454,7 +454,7 @@
    "owner": "tinylevers",
    "name": "Kitbag",
    "url": "https://github.com/tinylevers/Kitbag",
-   "homepage": null,
+   "homepage": "https://tinylevers.pages.dev/kitbag/",
    "summary": "One iPhone app for a student's everyday tools (timetable, GPA, calendar, notes, weather) that also runs Headway and Mantissa inside itself.",
    "group": "Apps/iPhone",
    "status": "released",
@@ -505,13 +505,13 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-10-24T14:49:38Z",
-   "pushedAt": "2026-11-30T13:56:30Z",
-   "lastActive": "2026-11-30T01:18:12Z",
+   "pushedAt": "2026-12-05T22:03:42Z",
+   "lastActive": "2026-12-05T22:03:30Z",
    "lastActiveFrom": "commit",
    "commits": {
-    "last90d": 115,
-    "last52w": 115,
-    "activeDays": 14
+    "last90d": 116,
+    "last52w": 116,
+    "activeDays": 15
    },
    "weekly": [
     0,
@@ -558,14 +558,14 @@
     0,
     0,
     0,
-    1,
-    54,
+    33,
+    28,
     11,
-    9,
-    0,
-    4,
+    3,
+    1,
     30,
-    6
+    9,
+    1
    ],
    "releases": {
     "count": 2,
@@ -591,6 +591,11 @@
    },
    "recent": [
     {
+     "subject": "README: link to the website",
+     "date": "2026-12-05T22:03:30Z",
+     "url": "https://github.com/tinylevers/Kitbag/commit/1670e708932d73eaf4cff6714cc791104bd9f9ae"
+    },
+    {
      "subject": "PRIVACY.md: the contact line names the contact form",
      "date": "2026-11-30T01:18:12Z",
      "url": "https://github.com/tinylevers/Kitbag/commit/19017d873cd63bc1c9aa473aa69b5ec582bd38b5"
@@ -599,11 +604,6 @@
      "subject": "Version 0.8.7: the support page is the contact",
      "date": "2026-11-30T01:16:05Z",
      "url": "https://github.com/tinylevers/Kitbag/commit/d52f26b43cb92ca3fcd21066e701e84c2303cfd7"
-    },
-    {
-     "subject": "PRIVACY.md: keeping, deleting and withdrawing (guideline 5.1.1(i))",
-     "date": "2026-11-29T20:22:45Z",
-     "url": "https://github.com/tinylevers/Kitbag/commit/fbde1158fc0a75e7510a0035f72244a9e17e463f"
     }
    ]
   },
@@ -612,7 +612,7 @@
    "owner": "tinylevers",
    "name": "Tapdeck",
    "url": "https://github.com/tinylevers/Tapdeck",
-   "homepage": null,
+   "homepage": "https://tinylevers.pages.dev/tapdeck/",
    "summary": "Audio routing, mixing and recording for macOS: per-app capture, virtual devices and several outputs per mix",
    "group": "Apps/Mac",
    "status": "released",
@@ -663,13 +663,13 @@
    "stars": 1,
    "forks": 1,
    "createdAt": "2026-10-10T15:48:23Z",
-   "pushedAt": "2026-11-30T01:09:56Z",
-   "lastActive": "2026-11-29T02:48:53Z",
+   "pushedAt": "2026-12-05T17:07:41Z",
+   "lastActive": "2026-12-05T17:07:36Z",
    "lastActiveFrom": "commit",
    "commits": {
-    "last90d": 123,
-    "last52w": 125,
-    "activeDays": 17
+    "last90d": 124,
+    "last52w": 126,
+    "activeDays": 18
    },
    "weekly": [
     0,
@@ -710,20 +710,20 @@
     0,
     0,
     0,
-    0,
-    13,
-    53,
-    30,
-    0,
+    2,
+    47,
+    39,
     8,
-    15,
+    0,
+    10,
+    13,
     4,
     0,
     0,
     0,
-    0,
-    2,
-    0
+    1,
+    1,
+    1
    ],
    "releases": {
     "count": 2,
@@ -749,6 +749,11 @@
    },
    "recent": [
     {
+     "subject": "Link the website",
+     "date": "2026-12-05T17:07:36Z",
+     "url": "https://github.com/tinylevers/Tapdeck/commit/72462aa18b5a38648adb8e974dde14da8b9ed9d4"
+    },
+    {
      "subject": "Point the repository links to the tinylevers organization",
      "date": "2026-11-29T02:48:53Z",
      "url": "https://github.com/tinylevers/Tapdeck/commit/88cae3f93a9b1662f1bc683ff772cd78d489708b"
@@ -757,11 +762,6 @@
      "subject": "Switch to GPL-3.0: LICENSE, README, copyright string, and a copy of the licence in the app",
      "date": "2026-11-22T18:43:51Z",
      "url": "https://github.com/tinylevers/Tapdeck/commit/681547050372161b6d48045f98a8f9cd8ace661d"
-    },
-    {
-     "subject": "docs: describe Tapdeck in its own words",
-     "date": "2026-10-24T15:27:30Z",
-     "url": "https://github.com/tinylevers/Tapdeck/commit/0e30feb59dcbffbc71ab951a88fa5c1d6d7a6f7c"
     }
    ]
   },
@@ -859,14 +859,14 @@
     0,
     3,
     0,
-    6,
-    2,
+    7,
+    1,
     0,
     0,
     0,
     0,
-    0,
-    2,
+    1,
+    1,
     0
    ],
    "releases": {
@@ -909,7 +909,7 @@
    "owner": "tinylevers",
    "name": "Paddock",
    "url": "https://github.com/tinylevers/Paddock",
-   "homepage": null,
+   "homepage": "https://tinylevers.pages.dev/paddock/",
    "summary": "Menu bar app that runs the shared local Ollama server: on/off, state at a glance, local-only with cloud features off.",
    "group": "Apps/Mac",
    "status": "released",
@@ -949,13 +949,13 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-10-11T14:59:15Z",
-   "pushedAt": "2026-11-30T01:09:54Z",
-   "lastActive": "2026-11-29T02:48:52Z",
+   "pushedAt": "2026-12-05T17:07:43Z",
+   "lastActive": "2026-12-05T17:07:39Z",
    "lastActiveFrom": "commit",
    "commits": {
-    "last90d": 14,
-    "last52w": 14,
-    "activeDays": 8
+    "last90d": 15,
+    "last52w": 15,
+    "activeDays": 9
    },
    "weekly": [
     0,
@@ -1001,15 +1001,15 @@
     0,
     7,
     0,
-    3,
-    2,
+    4,
+    1,
     0,
     0,
     0,
     0,
-    0,
-    2,
-    0
+    1,
+    1,
+    1
    ],
    "releases": {
     "count": 1,
@@ -1030,6 +1030,11 @@
    },
    "recent": [
     {
+     "subject": "Link the website",
+     "date": "2026-12-05T17:07:39Z",
+     "url": "https://github.com/tinylevers/Paddock/commit/9a18d66dacdfb8baef7687ce57544ecf336544f0"
+    },
+    {
      "subject": "Point the repository links to the tinylevers organization",
      "date": "2026-11-29T02:48:52Z",
      "url": "https://github.com/tinylevers/Paddock/commit/9b86baa9ec8bf2a892472869422a17537b061dde"
@@ -1038,11 +1043,6 @@
      "subject": "Switch to GPL-3.0: LICENSE, README, copyright string, and a copy of the licence in the app",
      "date": "2026-11-22T18:43:51Z",
      "url": "https://github.com/tinylevers/Paddock/commit/c4499f129ea2b04deb125b93c6e9070ff0fd757c"
-    },
-    {
-     "subject": "Write Taiyaku with a capital, like its repository",
-     "date": "2026-10-13T04:07:36Z",
-     "url": "https://github.com/tinylevers/Paddock/commit/eb57683657a13e9807d2813a005a5f0ce4426fec"
     }
    ]
   },
@@ -1141,8 +1141,8 @@
     0,
     0,
     0,
-    3,
-    31,
+    34,
+    0,
     0,
     0,
     0,
@@ -1617,8 +1617,8 @@
     0,
     0,
     0,
-    0,
     4,
+    0,
     0,
     0,
     0,
@@ -1877,8 +1877,8 @@
     0,
     0,
     0,
-    0,
-    11,
+    10,
+    1,
     0,
     0,
     0,
@@ -2063,8 +2063,8 @@
     0,
     0,
     0,
-    5,
-    31,
+    36,
+    0,
     0,
     0,
     0,
@@ -2163,7 +2163,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-11-02T01:00:09Z",
-   "pushedAt": "2026-12-04T04:30:35Z",
+   "pushedAt": "2026-12-05T12:12:27Z",
    "lastActive": "2026-11-03T08:00:00Z",
    "lastActiveFrom": "contribution",
    "commits": {
@@ -2217,8 +2217,8 @@
     0,
     0,
     0,
-    0,
-    21,
+    6,
+    15,
     19,
     0,
     0,
@@ -2279,46 +2279,9 @@
   "otherLanguageShare": 0.03191330150205637
  },
  "calendar": {
-  "total": 1033,
-  "activeDays": 92,
+  "total": 1040,
+  "activeDays": 93,
   "weeks": [
-   [
-    {
-     "date": "2025-11-30",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-12-01",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-12-02",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-12-03",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-12-04",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-12-05",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-12-06",
-     "count": 0,
-     "level": 0
-    }
-   ],
    [
     {
      "date": "2025-12-07",
@@ -4239,6 +4202,13 @@
     },
     {
      "date": "2026-12-05",
+     "count": 7,
+     "level": 1
+    }
+   ],
+   [
+    {
+     "date": "2026-12-06",
      "count": 0,
      "level": 0
     }
