@@ -1,59 +1,59 @@
 {
  "schema": 3,
- "generatedAt": "2026-12-06T12:09:52.301Z",
+ "generatedAt": "2026-12-07T13:46:01.602Z",
  "weekStarts": [
-  "2025-12-07T12:09:52.301Z",
-  "2025-12-14T12:09:52.301Z",
-  "2025-12-21T12:09:52.301Z",
-  "2025-12-28T12:09:52.301Z",
-  "2026-01-04T12:09:52.301Z",
-  "2026-01-11T12:09:52.301Z",
-  "2026-01-18T12:09:52.301Z",
-  "2026-01-25T12:09:52.301Z",
-  "2026-02-01T12:09:52.301Z",
-  "2026-02-08T12:09:52.301Z",
-  "2026-02-15T12:09:52.301Z",
-  "2026-02-22T12:09:52.301Z",
-  "2026-03-01T12:09:52.301Z",
-  "2026-03-08T12:09:52.301Z",
-  "2026-03-15T12:09:52.301Z",
-  "2026-03-22T12:09:52.301Z",
-  "2026-03-29T12:09:52.301Z",
-  "2026-04-05T12:09:52.301Z",
-  "2026-04-12T12:09:52.301Z",
-  "2026-04-19T12:09:52.301Z",
-  "2026-04-26T12:09:52.301Z",
-  "2026-05-03T12:09:52.301Z",
-  "2026-05-10T12:09:52.301Z",
-  "2026-05-17T12:09:52.301Z",
-  "2026-05-24T12:09:52.301Z",
-  "2026-05-31T12:09:52.301Z",
-  "2026-06-07T12:09:52.301Z",
-  "2026-06-14T12:09:52.301Z",
-  "2026-06-21T12:09:52.301Z",
-  "2026-06-28T12:09:52.301Z",
-  "2026-07-05T12:09:52.301Z",
-  "2026-07-12T12:09:52.301Z",
-  "2026-07-19T12:09:52.301Z",
-  "2026-07-26T12:09:52.301Z",
-  "2026-08-02T12:09:52.301Z",
-  "2026-08-09T12:09:52.301Z",
-  "2026-08-16T12:09:52.301Z",
-  "2026-08-23T12:09:52.301Z",
-  "2026-08-30T12:09:52.301Z",
-  "2026-09-06T12:09:52.301Z",
-  "2026-09-13T12:09:52.301Z",
-  "2026-09-20T12:09:52.301Z",
-  "2026-09-27T12:09:52.301Z",
-  "2026-10-04T12:09:52.301Z",
-  "2026-10-11T12:09:52.301Z",
-  "2026-10-18T12:09:52.301Z",
-  "2026-10-25T12:09:52.301Z",
-  "2026-11-01T12:09:52.301Z",
-  "2026-11-08T12:09:52.301Z",
-  "2026-11-15T12:09:52.301Z",
-  "2026-11-22T12:09:52.301Z",
-  "2026-11-29T12:09:52.301Z"
+  "2025-12-08T13:46:01.602Z",
+  "2025-12-15T13:46:01.602Z",
+  "2025-12-22T13:46:01.602Z",
+  "2025-12-29T13:46:01.602Z",
+  "2026-01-05T13:46:01.602Z",
+  "2026-01-12T13:46:01.602Z",
+  "2026-01-19T13:46:01.602Z",
+  "2026-01-26T13:46:01.602Z",
+  "2026-02-02T13:46:01.602Z",
+  "2026-02-09T13:46:01.602Z",
+  "2026-02-16T13:46:01.602Z",
+  "2026-02-23T13:46:01.602Z",
+  "2026-03-02T13:46:01.602Z",
+  "2026-03-09T13:46:01.602Z",
+  "2026-03-16T13:46:01.602Z",
+  "2026-03-23T13:46:01.602Z",
+  "2026-03-30T13:46:01.602Z",
+  "2026-04-06T13:46:01.602Z",
+  "2026-04-13T13:46:01.602Z",
+  "2026-04-20T13:46:01.602Z",
+  "2026-04-27T13:46:01.602Z",
+  "2026-05-04T13:46:01.602Z",
+  "2026-05-11T13:46:01.602Z",
+  "2026-05-18T13:46:01.602Z",
+  "2026-05-25T13:46:01.602Z",
+  "2026-06-01T13:46:01.602Z",
+  "2026-06-08T13:46:01.602Z",
+  "2026-06-15T13:46:01.602Z",
+  "2026-06-22T13:46:01.602Z",
+  "2026-06-29T13:46:01.602Z",
+  "2026-07-06T13:46:01.602Z",
+  "2026-07-13T13:46:01.602Z",
+  "2026-07-20T13:46:01.602Z",
+  "2026-07-27T13:46:01.602Z",
+  "2026-08-03T13:46:01.602Z",
+  "2026-08-10T13:46:01.602Z",
+  "2026-08-17T13:46:01.602Z",
+  "2026-08-24T13:46:01.602Z",
+  "2026-08-31T13:46:01.602Z",
+  "2026-09-07T13:46:01.602Z",
+  "2026-09-14T13:46:01.602Z",
+  "2026-09-21T13:46:01.602Z",
+  "2026-09-28T13:46:01.602Z",
+  "2026-10-05T13:46:01.602Z",
+  "2026-10-12T13:46:01.602Z",
+  "2026-10-19T13:46:01.602Z",
+  "2026-10-26T13:46:01.602Z",
+  "2026-11-02T13:46:01.602Z",
+  "2026-11-09T13:46:01.602Z",
+  "2026-11-16T13:46:01.602Z",
+  "2026-11-23T13:46:01.602Z",
+  "2026-11-30T13:46:01.602Z"
  ],
  "profile": {
   "login": "kosuke-satake",
@@ -154,32 +154,32 @@
     {
      "name": "Swift",
      "color": "#F05138",
-     "bytes": 1125591,
-     "share": 0.9623248847098895
+     "bytes": 1171006,
+     "share": 0.9626840579185907
     },
     {
      "name": "Python",
      "color": "#3572A5",
      "bytes": 13900,
-     "share": 0.01188381561105896
+     "share": 0.011427190300535106
     },
     {
      "name": "Shell",
      "color": "#89e051",
-     "bytes": 10924,
-     "share": 0.009339482139223603
+     "bytes": 12248,
+     "share": 0.010069081064816831
     },
     {
      "name": "JavaScript",
      "color": "#f1e05a",
      "bytes": 9623,
-     "share": 0.00822719119605902
+     "share": 0.007911068508061102
     },
     {
      "name": "TypeScript",
      "color": "#3178c6",
      "bytes": 9620,
-     "share": 0.008224626343768863
+     "share": 0.007908602207996237
     }
    ],
    "license": "GPL-3.0",
@@ -187,13 +187,13 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-10-25T17:03:42Z",
-   "pushedAt": "2026-12-05T17:13:31Z",
-   "lastActive": "2026-12-05T17:12:57Z",
+   "pushedAt": "2026-12-07T04:23:18Z",
+   "lastActive": "2026-12-07T01:22:10Z",
    "lastActiveFrom": "commit",
    "commits": {
-    "last90d": 110,
-    "last52w": 110,
-    "activeDays": 23
+    "last90d": 116,
+    "last52w": 116,
+    "activeDays": 24
    },
    "weekly": [
     0,
@@ -239,36 +239,48 @@
     0,
     0,
     30,
-    14,
+    17,
+    9,
+    10,
+    4,
     8,
-    13,
-    5,
-    7,
-    1,
-    11,
+    3,
+    8,
     20,
-    1
+    7
    ],
    "releases": {
-    "count": 0,
-    "latest": null,
-    "history": []
+    "count": 1,
+    "latest": {
+     "tag": "v1.0.0",
+     "name": "Routeline 1.0.0",
+     "publishedAt": "2026-12-07T02:35:25Z",
+     "url": "https://github.com/tinylevers/Routeline/releases/tag/v1.0.0",
+     "prerelease": false
+    },
+    "history": [
+     {
+      "tag": "v1.0.0",
+      "publishedAt": "2026-12-07T02:35:25Z",
+      "prerelease": false
+     }
+    ]
    },
    "recent": [
     {
-     "subject": "Link the website from the README",
-     "date": "2026-12-05T17:12:57Z",
-     "url": "https://github.com/tinylevers/Routeline/commit/33a7d99087b30488004e1bc0d85583390199a96f"
+     "subject": "Release 1.0.0",
+     "date": "2026-12-07T01:22:10Z",
+     "url": "https://github.com/tinylevers/Routeline/commit/4918b8e48831b8251e0b71c6b2e427df22804c55"
     },
     {
-     "subject": "Give the launch screen the colour of the map",
-     "date": "2026-11-30T01:29:54Z",
-     "url": "https://github.com/tinylevers/Routeline/commit/9dbcf3d03c082a5df073ce719348968a5a3f9012"
+     "subject": "Raise the version to 0.9.0, and make the timetable choice visible and safe",
+     "date": "2026-12-06T21:33:09Z",
+     "url": "https://github.com/tinylevers/Routeline/commit/d455e70723b0841b1647076341fd11f3003d9124"
     },
     {
-     "subject": "Point the privacy contact line at the support form",
-     "date": "2026-11-30T01:23:36Z",
-     "url": "https://github.com/tinylevers/Routeline/commit/80df728bb8fd31625138c99e30f4cc3fa845a7b5"
+     "subject": "Correct the store listing: keywords, screenshot sizes, languages",
+     "date": "2026-12-06T16:40:04Z",
+     "url": "https://github.com/tinylevers/Routeline/commit/3eb5010fa618907699186ea86a3614d30a0a1934"
     }
    ]
   },
@@ -302,14 +314,14 @@
     {
      "name": "Swift",
      "color": "#F05138",
-     "bytes": 1339290,
-     "share": 0.9663433232126158
+     "bytes": 1419658,
+     "share": 0.9681880428615076
     },
     {
      "name": "Python",
      "color": "#3572A5",
      "bytes": 46646,
-     "share": 0.03365667678738412
+     "share": 0.03181195713849243
     }
    ],
    "license": "GPL-3.0",
@@ -317,13 +329,13 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-10-19T18:00:31Z",
-   "pushedAt": "2026-12-05T22:01:48Z",
-   "lastActive": "2026-12-05T17:15:05Z",
+   "pushedAt": "2026-12-06T21:47:16Z",
+   "lastActive": "2026-12-06T21:30:36Z",
    "lastActiveFrom": "commit",
    "commits": {
-    "last90d": 101,
-    "last52w": 101,
-    "activeDays": 22
+    "last90d": 112,
+    "last52w": 112,
+    "activeDays": 24
    },
    "weekly": [
     0,
@@ -369,26 +381,31 @@
     0,
     0,
     0,
-    17,
     21,
-    13,
+    20,
+    10,
     5,
     5,
-    24,
+    25,
     11,
-    4,
-    1
+    9,
+    6
    ],
    "releases": {
-    "count": 8,
+    "count": 9,
     "latest": {
-     "tag": "v1.1.1",
-     "name": "Mantissa 1.1.1",
-     "publishedAt": "2026-11-16T13:59:14Z",
-     "url": "https://github.com/tinylevers/Mantissa/releases/tag/v1.1.1",
+     "tag": "v1.2.0",
+     "name": "Mantissa 1.2.0",
+     "publishedAt": "2026-12-06T21:47:28Z",
+     "url": "https://github.com/tinylevers/Mantissa/releases/tag/v1.2.0",
      "prerelease": false
     },
     "history": [
+     {
+      "tag": "v1.2.0",
+      "publishedAt": "2026-12-06T21:47:28Z",
+      "prerelease": false
+     },
      {
       "tag": "v1.1.1",
       "publishedAt": "2026-11-16T13:59:14Z",
@@ -433,19 +450,19 @@
    },
    "recent": [
     {
-     "subject": "Link the app's page on the website from the README",
-     "date": "2026-12-05T17:15:05Z",
-     "url": "https://github.com/tinylevers/Mantissa/commit/5d10428e2119061368aec57025d5985f2c213996"
+     "subject": "Search the history field by field, and find what is shown",
+     "date": "2026-12-06T21:30:36Z",
+     "url": "https://github.com/tinylevers/Mantissa/commit/2cf42b33f02fd13d36d84cb6bbcd828ad56fab13"
     },
     {
-     "subject": "Point the privacy contact line at the support form",
-     "date": "2026-11-30T01:14:49Z",
-     "url": "https://github.com/tinylevers/Mantissa/commit/e07a38d0c10c58c9b4a6a97a5a662a4275db6ad8"
+     "subject": "Keep hardware-keyboard typing out of the formula while a text field has it",
+     "date": "2026-12-06T16:20:56Z",
+     "url": "https://github.com/tinylevers/Mantissa/commit/a23a6867281cd92770c28a95d0e87f85b9391439"
     },
     {
-     "subject": "Say in PRIVACY.md that there is nothing to withdraw or to ask to have deleted",
-     "date": "2026-11-29T20:22:13Z",
-     "url": "https://github.com/tinylevers/Mantissa/commit/268c07f283dac8c7cad301347a0a5db5d37668c5"
+     "subject": "List the new files of 1.2.0 in AGENTS.md",
+     "date": "2026-12-05T22:26:31Z",
+     "url": "https://github.com/tinylevers/Mantissa/commit/63514857ee547f2cb2b601d55ac174e28c07f11b"
     }
    ]
   },
@@ -484,20 +501,20 @@
     {
      "name": "Swift",
      "color": "#F05138",
-     "bytes": 893652,
-     "share": 0.9560771450304748
+     "bytes": 895085,
+     "share": 0.9539219520824963
     },
     {
      "name": "Shell",
      "color": "#89e051",
      "bytes": 28285,
-     "share": 0.03026081970071905
+     "share": 0.03014426832608457
     },
     {
      "name": "Python",
      "color": "#3572A5",
-     "bytes": 12770,
-     "share": 0.01366203526880616
+     "bytes": 14951,
+     "share": 0.01593377959141914
     }
    ],
    "license": "GPL-3.0",
@@ -505,13 +522,13 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-10-24T14:49:38Z",
-   "pushedAt": "2026-12-05T22:03:42Z",
-   "lastActive": "2026-12-05T22:03:30Z",
+   "pushedAt": "2026-12-06T16:52:04Z",
+   "lastActive": "2026-12-06T16:51:35Z",
    "lastActiveFrom": "commit",
    "commits": {
-    "last90d": 116,
-    "last52w": 116,
-    "activeDays": 15
+    "last90d": 123,
+    "last52w": 123,
+    "activeDays": 16
    },
    "weekly": [
     0,
@@ -558,25 +575,30 @@
     0,
     0,
     0,
-    33,
-    28,
-    11,
+    39,
+    23,
+    10,
     3,
     1,
     30,
     9,
-    1
+    8
    ],
    "releases": {
-    "count": 2,
+    "count": 3,
     "latest": {
-     "tag": "v0.8.7",
-     "name": "Kitbag 0.8.7",
-     "publishedAt": "2026-11-30T13:57:11Z",
-     "url": "https://github.com/tinylevers/Kitbag/releases/tag/v0.8.7",
+     "tag": "v0.8.8",
+     "name": "Kitbag 0.8.8",
+     "publishedAt": "2026-12-06T16:50:59Z",
+     "url": "https://github.com/tinylevers/Kitbag/releases/tag/v0.8.8",
      "prerelease": false
     },
     "history": [
+     {
+      "tag": "v0.8.8",
+      "publishedAt": "2026-12-06T16:50:59Z",
+      "prerelease": false
+     },
      {
       "tag": "v0.8.7",
       "publishedAt": "2026-11-30T13:57:11Z",
@@ -591,19 +613,19 @@
    },
    "recent": [
     {
-     "subject": "README: link to the website",
-     "date": "2026-12-05T22:03:30Z",
-     "url": "https://github.com/tinylevers/Kitbag/commit/1670e708932d73eaf4cff6714cc791104bd9f9ae"
+     "subject": "Store listing and review notes for the first App Store version",
+     "date": "2026-12-06T16:51:35Z",
+     "url": "https://github.com/tinylevers/Kitbag/commit/0210053b4485a67ea2f628930fe0356b9b04db25"
     },
     {
-     "subject": "PRIVACY.md: the contact line names the contact form",
-     "date": "2026-11-30T01:18:12Z",
-     "url": "https://github.com/tinylevers/Kitbag/commit/19017d873cd63bc1c9aa473aa69b5ec582bd38b5"
+     "subject": "Results: the widget label measurement",
+     "date": "2026-12-06T16:48:01Z",
+     "url": "https://github.com/tinylevers/Kitbag/commit/643b37e6a50d8edea6852102d1ac76da866fe621"
     },
     {
-     "subject": "Version 0.8.7: the support page is the contact",
-     "date": "2026-11-30T01:16:05Z",
-     "url": "https://github.com/tinylevers/Kitbag/commit/d52f26b43cb92ca3fcd21066e701e84c2303cfd7"
+     "subject": "Widget: the \"Next\" label at 0.9",
+     "date": "2026-12-06T16:47:01Z",
+     "url": "https://github.com/tinylevers/Kitbag/commit/6bee1ac25d4f81df4802d322c2587f1c68d1b9ef"
     }
    ]
   },
@@ -859,8 +881,8 @@
     0,
     3,
     0,
-    7,
-    1,
+    8,
+    0,
     0,
     0,
     0,
@@ -1001,8 +1023,8 @@
     0,
     7,
     0,
-    4,
-    1,
+    5,
+    0,
     0,
     0,
     0,
@@ -1149,8 +1171,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0
    ],
    "releases": {
@@ -1245,8 +1267,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1361,8 +1383,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1475,8 +1497,8 @@
     0,
     0,
     0,
-    3,
-    5,
+    8,
+    0,
     0,
     0,
     0,
@@ -2163,7 +2185,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-11-02T01:00:09Z",
-   "pushedAt": "2026-12-05T12:12:27Z",
+   "pushedAt": "2026-12-06T12:09:53Z",
    "lastActive": "2026-11-03T08:00:00Z",
    "lastActiveFrom": "contribution",
    "commits": {
@@ -2218,8 +2240,8 @@
     0,
     0,
     6,
-    15,
-    19,
+    30,
+    4,
     0,
     0,
     0,
@@ -2242,45 +2264,45 @@
  "stats": {
   "projects": 15,
   "released": 8,
-  "releases": 18,
+  "releases": 21,
   "active90": 9,
   "languages": [
    {
     "name": "Swift",
     "color": "#F05138",
-    "share": 0.7212041705880152
+    "share": 0.7269931474914118
    },
    {
     "name": "JavaScript",
     "color": "#f1e05a",
-    "share": 0.1444380167905669
+    "share": 0.141119743945246
    },
    {
     "name": "Astro",
     "color": "#ff5a03",
-    "share": 0.030480210500867733
+    "share": 0.02977996788419329
    },
    {
     "name": "TypeScript",
     "color": "#3178c6",
-    "share": 0.030373362747044958
+    "share": 0.02967557481652567
    },
    {
     "name": "Python",
     "color": "#3572A5",
-    "share": 0.024797133170435477
+    "share": 0.024610753575594377
    },
    {
     "name": "CSS",
     "color": "#663399",
-    "share": 0.016793804701013364
+    "share": 0.016407989197953686
    }
   ],
-  "otherLanguageShare": 0.03191330150205637
+  "otherLanguageShare": 0.03141282308907523
  },
  "calendar": {
-  "total": 1040,
-  "activeDays": 93,
+  "total": 1064,
+  "activeDays": 94,
   "weeks": [
    [
     {
@@ -4128,7 +4150,7 @@
     },
     {
      "date": "2026-11-21",
-     "count": 9,
+     "count": 10,
      "level": 1
     }
    ],
@@ -4172,12 +4194,12 @@
    [
     {
      "date": "2026-11-29",
-     "count": 47,
+     "count": 50,
      "level": 4
     },
     {
      "date": "2026-11-30",
-     "count": 1,
+     "count": 3,
      "level": 1
     },
     {
@@ -4202,13 +4224,18 @@
     },
     {
      "date": "2026-12-05",
-     "count": 7,
+     "count": 12,
      "level": 1
     }
    ],
    [
     {
      "date": "2026-12-06",
+     "count": 13,
+     "level": 1
+    },
+    {
+     "date": "2026-12-07",
      "count": 0,
      "level": 0
     }
